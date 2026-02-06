@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NexusPlay Frontend
 
-## Getting Started
+NexusPlay is a next-generation gaming marketplace and community platform designed to offer an immersive experience for gamers. This repository contains the frontend application, built with the latest web technologies to deliver a high-performance, visually stunning, and responsive user interface.
 
-First, run the development server:
+![NexusPlay](/reference/gaming_platform_landing_page/screen.png)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Technologies
+
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router)
+- **Core:** [React 19](https://react.dev/)
+- **Styling:** [Tailwind CSS 4](https://tailwindcss.com/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Linting:** [ESLint](https://eslint.org/)
+
+## ✨ Key Features
+
+NexusPlay includes a comprehensive suite of features for a modern gaming platform:
+
+*   **🛒 Digital Storefront:**
+    *   Dynamic game listing with filtering and sorting.
+    *   Flash sales, featured bundles, and trending sections.
+    *   Detailed game pages with media galleries, system requirements, and reviews.
+    *   Shopping cart and checkout flows.
+
+*   **👤 User Experience:**
+    *   **User Profiles:** Activity feeds, career stats, trophy cabinets, and customization.
+    *   **Wishlist:** Manage and track desired games.
+    *   **Library:** Access purchasing history and downloads.
+
+*   **🌐 Community & Social:**
+    *   **Community Hub:** Discussion forums, trending topics, and user interactions.
+    *   **News & Updates:** Latest gaming news, articles, and press releases.
+
+*   **🎨 Modern UI/UX:**
+    *   **Responsive Design:** Fully optimized for mobile, tablet, and desktop.
+    *   **Theming:** Dark mode centric design with vibrant accents.
+    *   **Interactive Elements:** Custom animations and transitions (Framer Motion integration in progress).
+
+## 🛠️ Getting Started
+
+### Prerequisites
+
+Ensure you have the following installed:
+*   Node.js (v20 or higher recommended)
+*   npm, yarn, pnpm, or bun
+
+### Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/rahulp772/nexusplay-frontend.git
+    cd nexusplay-frontend
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    # or
+    yarn install
+    # or
+    pnpm install
+    ```
+
+3.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
+
+4.  **Open the app:**
+    Visit [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📁 Project Structure
+
+```
+├── app/                  # Next.js App Router pages and layouts
+│   ├── components/       # Reusable UI components (Hero, GameCard, Navbar, etc.)
+│   ├── context/          # React Context providers (Auth, Theme, Cart, etc.)
+│   ├── data/             # Mock data for rapid prototyping
+│   ├── globals.css       # Global styles and Tailwind imports
+│   └── page.tsx          # Landing page
+├── public/               # Static assets (images, icons)
+├── reference/            # Design references and screenshots
+└── ...config files
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🤝 Contributing
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Contributions are welcome! Please feel free to verify functionality, submit a Pull Request, or open an issue for bugs and feature requests.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📄 License
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is open-source.
