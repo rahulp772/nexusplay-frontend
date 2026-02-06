@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nexus Gaming - Store</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1c2333",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #101622;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #282e39;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3f4756;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden antialiased selection:bg-primary selection:text-white">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between border-b border-[#282e39] bg-[#111318]/90 backdrop-blur-md px-6 py-3 lg:px-10">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-4 text-white hover:opacity-80 transition-opacity" href="#">
+<div class="size-8 flex items-center justify-center bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined">stadia_controller</span>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Nexus Gaming</h2>
+</a>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Store</a>
+<a class="text-[#9ca6ba] text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Library</a>
+<a class="text-[#9ca6ba] text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Community</a>
+<a class="text-[#9ca6ba] text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Support</a>
+</nav>
+</div>
+<div class="flex items-center gap-4 lg:gap-6">
+<div class="hidden md:flex items-center justify-end">
+<label class="flex items-center bg-[#282e39] rounded-xl px-3 h-10 w-64 focus-within:ring-2 focus-within:ring-primary transition-all">
+<span class="material-symbols-outlined text-[#9ca6ba]">search</span>
+<input class="w-full bg-transparent border-none text-white placeholder-[#9ca6ba] focus:ring-0 text-sm ml-2" placeholder="Search"/>
+</label>
+</div>
+<div class="flex items-center gap-3">
+<button class="relative text-[#9ca6ba] hover:text-white transition-colors p-1">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1 right-1 h-2 w-2 rounded-full bg-primary border-2 border-[#111318]"></span>
+</button>
+<button class="flex items-center justify-center rounded-xl bg-primary px-4 h-9 text-white text-sm font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+                        Sign In
+                    </button>
+<div class="hidden sm:block h-9 w-9 rounded-full bg-gray-700 bg-cover bg-center border border-[#282e39]" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBT7tpB9SQ5cJ9ELbp8rqGqpAb0NvcCJe5RSXTX7FbWREoYkN2r7xvEQEpLnGLGmrrKPw9jaziJPDodTCV94jCf1rjHv1L10m8d5XkAlhGMWq7xoSdVk_jNM_Y5pBfydI-Qy8y3Bi2Pf-9I8KgIroDDtLFQtySBJzX-yVv4SkH4frHWIriADeLxR1Zn0R6iFumd8zPP5AOE5V2SkgpTEUqoMM2wb4i30HI3YPqaZH5TOwwQlhvDMh3YIrOTbPe47csLOAm-BGtF2ys8");'>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Wrapper -->
+<main class="flex-1 flex flex-col">
+<!-- Hero Section -->
+<div class="w-full relative group/hero">
+<div class="relative min-h-[500px] lg:min-h-[600px] w-full flex flex-col justify-end p-6 lg:p-16 overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-[2s] group-hover/hero:scale-105" data-alt="Elden Ring dramatic landscape with glowing erdtree" style='background-image: linear-gradient(to top, #101622 0%, rgba(16, 22, 34, 0.6) 50%, rgba(16, 22, 34, 0.2) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAHPvmEJNs6xcu2mDY4eVuBxa0-p65-HNO_i0Er1agjqpfXZ0y5ZybM0TGLdqtKawp__0hLWsSBlFqFm16zBIaA3f1thxJuOTP2A4ktUeNu2ryq5b5psUbbx3DkjqtKqbnXSSQlYSAvGwiTleE0NKUsitMbZAr5S4zuFekFEx1CgcGb5jes_UccxmnLe3WnAzZGp_2prNbscOXrnwHbLahRC1m8DImcLMqYhXhSzWA7-jIb4PboWO4kqKzm4j_gFHyaiiKDHr2GfJuM");'>
+</div>
+<div class="relative z-10 max-w-3xl flex flex-col gap-4 animate-fade-in-up">
+<span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 border border-primary/30 w-fit backdrop-blur-sm">
+<span class="h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-xs font-bold text-primary tracking-wide uppercase">Featured This Week</span>
+</span>
+<h1 class="text-white text-5xl md:text-7xl font-black leading-tight tracking-[-0.033em] drop-shadow-2xl">
+                            Cyberpunk: Neon Shadows
+                        </h1>
+<p class="text-gray-200 text-lg md:text-xl font-normal max-w-2xl drop-shadow-md mb-4">
+                            Dive into the sprawling metropolis of Night City in this definitive expansion. New weapons, new cyberware, and a story that changes everything.
+                        </p>
+<div class="flex flex-wrap gap-4">
+<button class="flex items-center justify-center gap-2 rounded-xl h-12 px-8 bg-primary text-white text-base font-bold shadow-lg shadow-primary/30 hover:shadow-primary/50 hover:bg-primary/90 hover:-translate-y-0.5 transition-all">
+<span>Buy Now</span>
+<span class="bg-white/20 px-1.5 py-0.5 rounded text-xs ml-1">$59.99</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-xl h-12 px-6 bg-white/10 backdrop-blur-md border border-white/20 text-white text-base font-bold hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined">play_arrow</span>
+<span>Watch Trailer</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Content Area: Sidebar + Grid -->
+<div class="flex flex-1 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-8 gap-8">
+<!-- Sidebar Filters (Desktop) -->
+<aside class="hidden lg:flex w-64 flex-col gap-8 shrink-0">
+<!-- Categories -->
+<div class="flex flex-col gap-4">
+<h3 class="text-white font-bold text-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">filter_list</span> Filters
+                        </h3>
+<div class="flex flex-col gap-1">
+<a class="flex items-center justify-between px-3 py-2 rounded-xl bg-[#282e39] text-white font-medium transition-colors" href="#">
+<span>All Games</span>
+<span class="text-xs bg-white/10 px-2 py-0.5 rounded-full">124</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2 rounded-xl text-[#9ca6ba] hover:bg-[#282e39]/50 hover:text-white transition-colors" href="#">
+<span>Action</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2 rounded-xl text-[#9ca6ba] hover:bg-[#282e39]/50 hover:text-white transition-colors" href="#">
+<span>RPG</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2 rounded-xl text-[#9ca6ba] hover:bg-[#282e39]/50 hover:text-white transition-colors" href="#">
+<span>Strategy</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2 rounded-xl text-[#9ca6ba] hover:bg-[#282e39]/50 hover:text-white transition-colors" href="#">
+<span>Simulation</span>
+</a>
+<a class="flex items-center justify-between px-3 py-2 rounded-xl text-[#9ca6ba] hover:bg-[#282e39]/50 hover:text-white transition-colors" href="#">
+<span>Sports</span>
+</a>
+</div>
+</div>
+<!-- Platform -->
+<div class="flex flex-col gap-4">
+<h3 class="text-white font-bold text-base">Platform</h3>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="form-checkbox rounded border-gray-600 bg-[#282e39] text-primary focus:ring-primary focus:ring-offset-[#101622] h-5 w-5" type="checkbox"/>
+<span class="text-[#9ca6ba] group-hover:text-white transition-colors">Windows PC</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox rounded border-gray-600 bg-[#282e39] text-primary focus:ring-primary focus:ring-offset-[#101622] h-5 w-5" type="checkbox"/>
+<span class="text-[#9ca6ba] group-hover:text-white transition-colors">Mac OS</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox rounded border-gray-600 bg-[#282e39] text-primary focus:ring-primary focus:ring-offset-[#101622] h-5 w-5" type="checkbox"/>
+<span class="text-[#9ca6ba] group-hover:text-white transition-colors">PlayStation</span>
+</label>
+</div>
+</div>
+<!-- Price Range -->
+<div class="flex flex-col gap-4">
+<h3 class="text-white font-bold text-base">Price</h3>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox rounded border-gray-600 bg-[#282e39] text-primary focus:ring-primary focus:ring-offset-[#101622] h-5 w-5" type="checkbox"/>
+<span class="text-[#9ca6ba] group-hover:text-white transition-colors">Free to Play</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="form-checkbox rounded border-gray-600 bg-[#282e39] text-primary focus:ring-primary focus:ring-offset-[#101622] h-5 w-5" type="checkbox"/>
+<span class="text-[#9ca6ba] group-hover:text-white transition-colors">Under $20</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="form-checkbox rounded border-gray-600 bg-[#282e39] text-primary focus:ring-primary focus:ring-offset-[#101622] h-5 w-5" type="checkbox"/>
+<span class="text-[#9ca6ba] group-hover:text-white transition-colors">Special Offers</span>
+</label>
+</div>
+</div>
+</aside>
+<!-- Listing Column -->
+<div class="flex flex-col flex-1 gap-6 min-w-0">
+<!-- Search & Chips Toolbar -->
+<div class="flex flex-col gap-4">
+<!-- Mobile Search (Visible only on small screens) -->
+<div class="lg:hidden w-full">
+<label class="flex items-center bg-[#282e39] rounded-xl px-4 h-12 w-full">
+<span class="material-symbols-outlined text-[#9ca6ba]">search</span>
+<input class="w-full bg-transparent border-none text-white placeholder-[#9ca6ba] focus:ring-0 ml-2" placeholder="Search for games..."/>
+</label>
+</div>
+<!-- Chips Row -->
+<div class="flex flex-wrap items-center gap-3 pb-2">
+<button class="flex items-center gap-2 h-9 px-4 rounded-xl bg-primary text-white text-sm font-medium hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+                                New &amp; Trending
+                            </button>
+<button class="flex items-center gap-2 h-9 px-4 rounded-xl bg-[#282e39] text-[#9ca6ba] text-sm font-medium hover:bg-[#343b48] hover:text-white transition-all border border-transparent hover:border-white/10">
+<span class="material-symbols-outlined text-[18px]">star</span>
+                                Top Rated
+                            </button>
+<button class="flex items-center gap-2 h-9 px-4 rounded-xl bg-[#282e39] text-[#9ca6ba] text-sm font-medium hover:bg-[#343b48] hover:text-white transition-all border border-transparent hover:border-white/10">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+                                Coming Soon
+                            </button>
+<button class="flex items-center gap-2 h-9 px-4 rounded-xl bg-[#282e39] text-[#9ca6ba] text-sm font-medium hover:bg-[#343b48] hover:text-white transition-all border border-transparent hover:border-white/10">
+<span class="material-symbols-outlined text-[18px]">local_offer</span>
+                                On Sale
+                            </button>
+<div class="flex-1"></div>
+<!-- Sort Dropdown Trigger -->
+<button class="flex items-center gap-2 text-[#9ca6ba] hover:text-white text-sm font-medium">
+                                Sort by: <span class="text-white">Popularity</span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Games Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-dark shadow-xl ring-1 ring-white/5 group-hover:ring-primary/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Sci-fi warrior character art" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Futuristic warrior in neon armor looking at a city" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4CXjEAzfxHbTItEm7n_dgg-O6SYdBuwakwgmS3QUVHJw6pJu4O7xD-iR-cEGuwlSr6CZ5eGzDu8zvBbwFf9FDVRQBHZV0xxzKfsX4Fmff9mHY4AHEFfulteCWzMqhw900qpImx2FVNcRCdn4ZE2_JVHhH53JYXqe0gTWqcZ6q3XU4xqikmBuW28WV0sMNBOdszFlpetNV0EsIw28h0W6n71bDSjRJMUiWkOs9czJqqDc4A6W2U0hwNFj_ZP9r6Y9cxgyp2HCzt8e6"/>
+<div class="absolute top-3 left-3 z-20">
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">New</span>
+</div>
+<div class="absolute top-3 right-3 z-20 flex gap-2">
+<button class="h-8 w-8 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-3 left-3 right-3 z-20 flex items-end justify-between">
+<div class="flex items-center gap-1 bg-black/60 backdrop-blur-sm px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-400 fill text-[16px]">star</span>
+<span class="text-white text-xs font-bold">4.9</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<h3 class="text-white text-lg font-bold truncate group-hover:text-primary transition-colors">Stellar Odyssey</h3>
+<div class="flex items-center justify-between text-[#9ca6ba] text-xs">
+<span>Sci-Fi RPG</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+<span class="material-symbols-outlined text-[16px]">stadia_controller</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-white font-bold">$69.99</span>
+<button class="bg-[#282e39] group-hover:bg-primary text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-dark shadow-xl ring-1 ring-white/5 group-hover:ring-primary/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Controller on table" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Abstract gaming controller setup with moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf94pbTyNNkZvyYb_6DybpNE3RbFqMKMqKuDl405tK2hwINSPkhQ8f1SV6TUMsKEU-wPSClgOd9M3ZUq7JOvEqO4ZTzklMNbOnTCGZqL7U02l7hItmf1JMnkUjxwDTiSSQ9jUJfxYYw9hHYcwd3tXCHxzgwihKBO7x41ucl6BqYzzycd0s0J_Wz1v-OsA_VaySB873RvolfsiWTy8Di0TtQwikbmAaHyG9ZZzNRhWVEycp5juWkzoF4l100uo68DoHaiTjocNGs7Gf"/>
+<div class="absolute bottom-3 left-3 right-3 z-20 flex items-end justify-between">
+<div class="flex items-center gap-1 bg-black/60 backdrop-blur-sm px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-400 fill text-[16px]">star</span>
+<span class="text-white text-xs font-bold">4.5</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<h3 class="text-white text-lg font-bold truncate group-hover:text-primary transition-colors">Grid Runner 2077</h3>
+<div class="flex items-center justify-between text-[#9ca6ba] text-xs">
+<span>Racing</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="bg-green-500/20 text-green-400 text-[10px] px-1.5 py-0.5 rounded">-20%</span>
+<span class="text-gray-400 line-through text-xs">$49.99</span>
+<span class="text-white font-bold">$39.99</span>
+</div>
+<button class="bg-[#282e39] group-hover:bg-primary text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-dark shadow-xl ring-1 ring-white/5 group-hover:ring-primary/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Fantasy landscape" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Mystical forest landscape with fog" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKFvseJUrsQM3vAX-yFK9qCKBpsfRkH_Ux29LFVVQ8Wuq7pkA21GX7P29XAK5Ii0dX6y1kQ_4tO3-L1_hima_IxMWk8UlIzHpiw7Z9cFN0Y1qkC8WJzizfK8mdZ9l1XyVdTseTNfbCBxNxpUN9iydoxHhIf8e63S1lNAuyBTPpAS8I6bFNh4fCTFCi8lAiIrih9UatUvg80B2GfjDGN_JGmI60SI7XddtkIouJMqTKH3R9ZqhgMYmjHf_ilmiv2ssgjKmQdwiZVqFE"/>
+<div class="absolute bottom-3 left-3 right-3 z-20 flex items-end justify-between">
+<div class="flex items-center gap-1 bg-black/60 backdrop-blur-sm px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-400 fill text-[16px]">star</span>
+<span class="text-white text-xs font-bold">4.7</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<h3 class="text-white text-lg font-bold truncate group-hover:text-primary transition-colors">Eldoria: The Lost</h3>
+<div class="flex items-center justify-between text-[#9ca6ba] text-xs">
+<span>Adventure</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+<span class="material-symbols-outlined text-[16px]">stadia_controller</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-white font-bold">$59.99</span>
+<button class="bg-[#282e39] group-hover:bg-primary text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-dark shadow-xl ring-1 ring-white/5 group-hover:ring-primary/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Retro arcade style" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Pixelated retro arcade machine aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAprC6PoMgOKDIlCB62OQRlgyc0XcPWXLdb8U9n8r9jpTF-VYRXtDxOxYk8jOOFvFI6wN9vJWtht7UnH3crN84to1f6yilVwdWwjeIjJQRAoOK-4jmlA0PE3uvd_pHuRfIQMRMPB92ztGkSTpXP-x02CyVMCor0WCHFECgAPgwS8ILcKkCz9GyXQ0lkbE7kz3imGjIYPZ9yaWd-_BCQqjSaPrSUwdgtfCI96NIVeyaj0J-EEeRdnglZs7o7oqGoCU1OSiuwiJe0dnCl"/>
+<div class="absolute bottom-3 left-3 right-3 z-20 flex items-end justify-between">
+<div class="flex items-center gap-1 bg-black/60 backdrop-blur-sm px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-400 fill text-[16px]">star</span>
+<span class="text-white text-xs font-bold">4.2</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<h3 class="text-white text-lg font-bold truncate group-hover:text-primary transition-colors">Neon Drifter</h3>
+<div class="flex items-center justify-between text-[#9ca6ba] text-xs">
+<span>Indie • Arcade</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-white font-bold">$14.99</span>
+<button class="bg-[#282e39] group-hover:bg-primary text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-dark shadow-xl ring-1 ring-white/5 group-hover:ring-primary/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Space background" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Deep space nebula and stars" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQdJqIQq3YdCmLMR4yVemB883GJjYt2PQGhEkQgj2gU6dETymjkjarLGfMCBDNmwOBUhpqbnKqEhlxY1-WDFVsaUrVIudc7qqk5qnWjixX2lYb5Gzz3Itji991P-SdUPMUJMei7ZlIxXMfzy4ibQC2r2jRqRQF9kazogRf056cAFfnEuKztQj04VFigPZTpEikrTxl6YYXIuUGUniacY3Mjx8tK6rvZjkJXNu176C7n_WjcycyZgT2DFXIqSU2ptkrz2kvYS5DIQR3"/>
+<div class="absolute top-3 left-3 z-20">
+<span class="bg-gray-700 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">Early Access</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 z-20 flex items-end justify-between">
+<div class="flex items-center gap-1 bg-black/60 backdrop-blur-sm px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-400 fill text-[16px]">star</span>
+<span class="text-white text-xs font-bold">4.0</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<h3 class="text-white text-lg font-bold truncate group-hover:text-primary transition-colors">Void Walkers</h3>
+<div class="flex items-center justify-between text-[#9ca6ba] text-xs">
+<span>Strategy</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+<span class="material-symbols-outlined text-[16px]">stadia_controller</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-white font-bold">$29.99</span>
+<button class="bg-[#282e39] group-hover:bg-primary text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-dark shadow-xl ring-1 ring-white/5 group-hover:ring-primary/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Soccer ball" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Soccer ball on a dark field stadium background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXfBWLFBsaT1ywYcMuSTVR2h6RqwWUTqghM9LQkjRG06lH0uiTmYBtJgdYpGrBmNQRNuN5yDlL09jsCU2lnW03IRJXPfd0oJ80KYm6j6tKSBZBeMW_LMIOLiIO2XJxZ8hVc_emz57cE8FDki-XwlJ81RedExdBt8p9KXPluKO2XmD_BaKheQKho7BallkqdfiZ4KpceAS87Rob9Kb80VZvJn6pS09HLNIQWoufUqrwLrBGAoY43J99d-0FxUMSwC-_35hKROxjR1-z"/>
+<div class="absolute bottom-3 left-3 right-3 z-20 flex items-end justify-between">
+<div class="flex items-center gap-1 bg-black/60 backdrop-blur-sm px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-400 fill text-[16px]">star</span>
+<span class="text-white text-xs font-bold">3.8</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<h3 class="text-white text-lg font-bold truncate group-hover:text-primary transition-colors">Pro Striker 24</h3>
+<div class="flex items-center justify-between text-[#9ca6ba] text-xs">
+<span>Sports</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+<span class="material-symbols-outlined text-[16px]">stadia_controller</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-white font-bold">$59.99</span>
+<button class="bg-[#282e39] group-hover:bg-primary text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+<!-- Card 7 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-dark shadow-xl ring-1 ring-white/5 group-hover:ring-primary/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Abstract geometric shapes" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Abstract dark geometric shapes with purple lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRLvav2BNKxjU6U65iSGilMhzUccfsIk_gZsvaJ5kvvhkMJG7_G1tsS4gJFU1bsiHDegrGpJH1TTtrTgSzZ-b_57LpOHSaiws-ylXa8IXQowVJLh_jNzTZwQZrYUp4FV5BlY_CayywOWf2sOZGclBUbHdTrr_3yl07MzFBPpSuj84jnFv0ah6Lrhhy3MkUXvgwCL64uO2OIgM4ahatMUFTYGjpvCzEfCG11qyUvb9lrH3rAKPcnp1_fibmNp5Lu42KEEdy25-MnSwe"/>
+<div class="absolute bottom-3 left-3 right-3 z-20 flex items-end justify-between">
+<div class="flex items-center gap-1 bg-black/60 backdrop-blur-sm px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-400 fill text-[16px]">star</span>
+<span class="text-white text-xs font-bold">4.6</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<h3 class="text-white text-lg font-bold truncate group-hover:text-primary transition-colors">Cyber Puzzle X</h3>
+<div class="flex items-center justify-between text-[#9ca6ba] text-xs">
+<span>Puzzle</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+<span class="material-symbols-outlined text-[16px]">phone_iphone</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-white font-bold">Free</span>
+<button class="bg-[#282e39] group-hover:bg-primary text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors">Play Now</button>
+</div>
+</div>
+</div>
+<!-- Card 8 -->
+<div class="group flex flex-col gap-3 cursor-pointer">
+<div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl bg-surface-dark shadow-xl ring-1 ring-white/5 group-hover:ring-primary/50 transition-all">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Dark forest texture" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Dark fantasy texture with grunge elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHUXM865SnmUEm-eDwnHcQ0AV7HTHNSgypAlIbiiBbqokSUFf6uLXICI9MfnrfP10KSXlv9M4xReTVhnplpNWHCdcKf6vaGXrUMKvrAsO3eQxxRDT761lE1OGKfCGAVvikIFFM3VRY49JRFc7Yy9W18gRlst1bBsufCyzxFQv77mInAyVtObBnik-rNZYx-twWdyf-jiuxSAjDRSb5pWYI0_3jWJQ2HmFrZmMh1r5veP4x0-NLj9EEmgQbkwk69QTdAzHd-WdvX2JN"/>
+<div class="absolute bottom-3 left-3 right-3 z-20 flex items-end justify-between">
+<div class="flex items-center gap-1 bg-black/60 backdrop-blur-sm px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-400 fill text-[16px]">star</span>
+<span class="text-white text-xs font-bold">4.4</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-1">
+<h3 class="text-white text-lg font-bold truncate group-hover:text-primary transition-colors">Shadow Realms</h3>
+<div class="flex items-center justify-between text-[#9ca6ba] text-xs">
+<span>MMORPG</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[16px]">desktop_windows</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="text-white font-bold">$19.99</span>
+<button class="bg-[#282e39] group-hover:bg-primary text-white text-xs font-bold py-2 px-4 rounded-lg transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination Load More -->
+<div class="flex justify-center mt-12 mb-8">
+<button class="flex items-center gap-2 px-8 py-3 rounded-xl bg-[#282e39] text-white font-bold hover:bg-[#343b48] transition-colors border border-white/5">
+<span class="material-symbols-outlined animate-spin" style="font-size: 20px;">refresh</span>
+                            Load More Games
+                        </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Simple -->
+<footer class="border-t border-[#282e39] bg-[#111318] py-8 px-6">
+<div class="max-w-[1600px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">stadia_controller</span>
+<span class="text-white font-bold text-lg">Nexus Gaming</span>
+</div>
+<div class="flex gap-8 text-[#9ca6ba] text-sm">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-white transition-colors" href="#">Cookie Policy</a>
+</div>
+<div class="text-[#9ca6ba] text-sm">
+                    © 2023 Nexus Gaming. All rights reserved.
+                </div>
+</div>
+</footer>
+</div>
+</body></html>

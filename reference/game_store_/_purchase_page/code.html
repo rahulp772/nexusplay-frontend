@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GameStore - Cyber Warfare 2077</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "primary-hover": "#0b4ecf",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "card-dark": "#1b1f27",
+                        "card-border": "#282e39",
+                        "text-secondary": "#9ca6ba",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111318; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #282e39; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3b4354; 
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-white font-display antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+<!-- Navbar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#111318]/90 backdrop-blur-md border-b border-[#282e39]">
+<div class="max-w-[1440px] mx-auto px-4 lg:px-10 py-3 flex items-center justify-between whitespace-nowrap">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 text-primary">
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">GameStore</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-white text-sm font-bold hover:text-primary transition-colors" href="#">Store</a>
+<a class="text-[#9ca6ba] text-sm font-medium hover:text-white transition-colors" href="#">Library</a>
+<a class="text-[#9ca6ba] text-sm font-medium hover:text-white transition-colors" href="#">Community</a>
+<a class="text-[#9ca6ba] text-sm font-medium hover:text-white transition-colors" href="#">Support</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex w-64 items-center bg-[#282e39] rounded-lg h-10 px-3 gap-2">
+<span class="material-symbols-outlined text-[#9ca6ba] text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-white placeholder-[#9ca6ba] w-full p-0" placeholder="Search games..."/>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white cursor-pointer hover:text-primary">notifications</span>
+<div class="size-9 rounded-full bg-cover bg-center border-2 border-[#282e39]" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBtqgcaxH_SC6bcQVbQM4EJdgEhY330Df8LwpQQajHqgU76K3T--Ttg6pJ_40NIAds3KOIgl5IS5nWd3gcvd0epe1aYTG5l7jQ0nJfR3O9sUvd3qp0rHlo6kFu7eMhwWi6qFlHqV5PqTLSTmzclbVEVh7VKyfN5P01ToZsKS92cqxZAhd3x257rYStDL6GfksljMsm7a2iKujLSCn85EW6mafVQt8FzSnuWITSEKmzIqiIlOXRoSLWVQQ_61LZWR2K5tM4IGmkvnO4d");'></div>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<div class="relative w-full h-[70vh] min-h-[500px] mt-16">
+<!-- Hero Background -->
+<div class="absolute inset-0 w-full h-full">
+<div class="absolute inset-0 bg-gradient-to-t from-[#101622] via-[#101622]/40 to-transparent z-10"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-[#101622] via-[#101622]/60 to-transparent z-10"></div>
+<img alt="Cyberpunk city street with neon lights and rain at night" class="w-full h-full object-cover object-center" data-alt="Futuristic cyberpunk city street with neon lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnnJZJv0BWe4OLZmdHH7KBiHXZw-OXU_ZsYoHrk8CbInE6hlXpcqopHeoyGJtTugwdvxcDzWOv-b4SES8rIQSZyme16oh_bR4hvlyhwyGhYBpJ5Ti0iAtDRVWX_htjOmBpTiooBpVYl7W-Qo-Dmw8AjzonXB9MktSUW5ThbRtBNeML1-LanHD3mak34C3-9KHTue2Qz29V5beWnCHqfspmYjNJNNftuYIFLgB8CjCAJrcAPH-tOGwKFWzW_693ARCP4greQrgexYuD"/>
+</div>
+<!-- Hero Content -->
+<div class="relative z-20 h-full max-w-[1440px] mx-auto px-4 lg:px-10 flex flex-col justify-center pb-12">
+<div class="max-w-3xl flex flex-col gap-4 animate-fade-in-up">
+<div class="flex items-center gap-3">
+<span class="px-2 py-1 rounded bg-white/10 backdrop-blur text-xs font-bold uppercase tracking-wider border border-white/20">Action RPG</span>
+<span class="px-2 py-1 rounded bg-white/10 backdrop-blur text-xs font-bold uppercase tracking-wider border border-white/20">Open World</span>
+</div>
+<h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter uppercase leading-[0.9]">
+                    Cyber<br/>Warfare <span class="text-primary">2077</span>
+</h1>
+<p class="text-lg md:text-xl text-gray-200 max-w-2xl font-light leading-relaxed mt-2">
+                    Experience the next generation of warfare in a dystopian future where every choice defines your legacy. The city is yours to burn.
+                </p>
+<div class="flex items-center gap-6 mt-4 text-[#9ca6ba] text-sm font-medium">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[#0bda5e] text-[20px]">star</span>
+<span class="text-white font-bold">4.8</span>
+<span>(12.5k Reviews)</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-[#3b4354]"></div>
+<span>Release: Nov 15, 2077</span>
+<div class="w-1 h-1 rounded-full bg-[#3b4354]"></div>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-[18px]">desktop_windows</span>
+<span class="material-symbols-outlined text-[18px]">gamepad</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Content Layout -->
+<main class="relative z-30 -mt-20 pb-20">
+<div class="max-w-[1440px] mx-auto px-4 lg:px-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column (Content) -->
+<div class="lg:col-span-8 flex flex-col gap-10">
+<!-- Media Gallery -->
+<div class="bg-card-dark border border-card-border rounded-xl overflow-hidden shadow-2xl">
+<!-- Main Preview -->
+<div class="aspect-video w-full bg-black relative group cursor-pointer">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-60 transition-opacity" data-alt="First person view of a futuristic gun in a neon lit room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlRoDUAVmNGTN4_WTayHEoBQ55ws4oZBT67KqngXB2l688vvLSt9hXSKxI3LtdPgDX67YFcb_777-Ab7z7wZvQsWGGfY27SV8lAIi6E9GkJlHv5MDvDOFC8F4LUM01je4zeP2jGfvx_GrSrVm_bZOhwfzvvaP1kIKXc8ScBp8RYeRWHSGN5tkeNbMgev23RNH0oWPkOHLK71J_00wkO6Ywqo_3ifAja8QVN9Bg9LBOlCsd1B7sIsQWnkGnFCLGV_TBepSbUC3ySLuw"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="size-16 rounded-full bg-primary/90 flex items-center justify-center pl-1 group-hover:scale-110 transition-transform shadow-[0_0_20px_rgba(13,89,242,0.5)]">
+<span class="material-symbols-outlined text-white text-3xl">play_arrow</span>
+</div>
+</div>
+</div>
+<!-- Thumbnails -->
+<div class="flex overflow-x-auto p-2 gap-2 hide-scrollbar">
+<button class="flex-shrink-0 w-32 aspect-video rounded-lg overflow-hidden border-2 border-primary relative">
+<img class="w-full h-full object-cover" data-alt="Gameplay screenshot thumbnail 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi_gHwOYw0N5kiJx56CqtLQmBBPpx-dIdwSUvTvxntPnTYp84n1uWGjVcbgD5HuXbg7obIyY-CC16wdqpr8Ph_8qNPwZqcbUWtofta6dj2wKFKTh3MsVFVqOfrxfzqcOvX3vGxyUUBXcdpSyHr4FeYTPB1Nvj9QdgRC8ToYktRui3cgNlP53rKaMx1R9QVM6y2yPE5I3OkMZ7j1jLXuDx14qntYAWT10KVB-fWJ-szXX6LHXgWz2XmkOPkEGyp9NoBvBcVDCHR35UP"/>
+<div class="absolute inset-0 bg-primary/20"></div>
+</button>
+<button class="flex-shrink-0 w-32 aspect-video rounded-lg overflow-hidden border border-transparent hover:border-white/50 opacity-60 hover:opacity-100 transition-all">
+<img class="w-full h-full object-cover" data-alt="Gameplay screenshot thumbnail 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjfo6I3L53Pp1VnkHLNx7jqgC9936-Lr_VbJw-dlqWYa0iXGQN6rL38hPLjklQECs8Y5KDYGjvK_ZEe-6qFt_AJgpID2ApxtkXYM4SXa3_m_WcYjzD9y121_PbWNbPSgaMqCR-aeXGLkpogOMlecBn9gZj8VSJWswIYMkUgTUsT6MKwx6z-iCXootFgCCEyPBEm16AD8oVBPtEw9alGIgNxD7ztwFlF63p0uY5YXvYONxIFYOF_XhTmAyK5Cjb2j77HV6OsSyLfolv"/>
+</button>
+<button class="flex-shrink-0 w-32 aspect-video rounded-lg overflow-hidden border border-transparent hover:border-white/50 opacity-60 hover:opacity-100 transition-all">
+<img class="w-full h-full object-cover" data-alt="Gameplay screenshot thumbnail 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8m00QiNiCxIHjQQ-BrPvF8JPU9CYp36pQsLKUms9dHqzYmsuXS5FCtFnD-JTugRb1Qov7lQZ3MBlEpo2LGn3OKHf50MlJBceiObwlurcbM_TJ9KiIejBm77om7BEYOva3CrcOSkhuPkNlNLuYsHlyxGcV146TDCtXfd5y5ZzmhCMO30S4M-Kb-b7Y-QS5shXAzAUo1DA8kdXqLJOeG7a1Ni5VsMsnfHkXLqhJgMd9uOrUiBuyD6OvQs8lsX7ag24I_oX2kn3ZuyZO"/>
+</button>
+<button class="flex-shrink-0 w-32 aspect-video rounded-lg overflow-hidden border border-transparent hover:border-white/50 opacity-60 hover:opacity-100 transition-all">
+<img class="w-full h-full object-cover" data-alt="Gameplay screenshot thumbnail 4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7lE_EtBvvl5JNwdHryylKktKLxDfYySjYxppyRFkq2SGYkrRt7NWAVQD5LE53oopZYuQpJtMr02xlMMwS_y6PokY2sdM0bZnRG41kWqO6v1mH3BND68fHt6WAD82mW8lMUZq8e9CRWh9mWJ_3uSKvnqdqPyLL2cQIhgX1RZK1zsBgEut43Q0czlbs3si5pae2XKd4fs-oRBJfswF-ZphHBNVOlnRyVB3UgqqHoVWCMHTIPNv-JKsx0aC8i2MUOT5-UdkJD5gtCTfs"/>
+</button>
+</div>
+</div>
+<!-- About Section -->
+<div class="flex flex-col gap-6">
+<h3 class="text-2xl font-bold uppercase tracking-tight border-l-4 border-primary pl-4">About The Game</h3>
+<p class="text-[#9ca6ba] leading-relaxed text-lg font-light">
+                            Cyber Warfare 2077 plunges you into the neon-soaked streets of Neo-Veridia, a sprawling metropolis ruled by corporate overlords and underground syndicates. As a mercenary enhanced with military-grade cybernetics, you must navigate a web of conspiracy, betrayal, and high-octane combat.
+                        </p>
+<p class="text-[#9ca6ba] leading-relaxed text-lg font-light">
+                            Customize your loadout with over 500 distinct weapons and augmentations. Hack into enemy networks to turn their defenses against them, or go in guns blazing with destructible environments and advanced physics.
+                        </p>
+<!-- Features Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+<div class="p-4 bg-card-dark border border-card-border rounded-lg flex items-start gap-4">
+<div class="p-2 bg-[#282e39] rounded text-primary">
+<span class="material-symbols-outlined">public</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Massive Open World</h4>
+<p class="text-sm text-[#9ca6ba] mt-1">Explore 6 unique districts with seamless transition.</p>
+</div>
+</div>
+<div class="p-4 bg-card-dark border border-card-border rounded-lg flex items-start gap-4">
+<div class="p-2 bg-[#282e39] rounded text-primary">
+<span class="material-symbols-outlined">memory</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Deep Cybernetics</h4>
+<p class="text-sm text-[#9ca6ba] mt-1">Modify your body to suit your playstyle.</p>
+</div>
+</div>
+<div class="p-4 bg-card-dark border border-card-border rounded-lg flex items-start gap-4">
+<div class="p-2 bg-[#282e39] rounded text-primary">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Co-op Multiplayer</h4>
+<p class="text-sm text-[#9ca6ba] mt-1">Team up with friends for high-stakes heists.</p>
+</div>
+</div>
+<div class="p-4 bg-card-dark border border-card-border rounded-lg flex items-start gap-4">
+<div class="p-2 bg-[#282e39] rounded text-primary">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Next-Gen Graphics</h4>
+<p class="text-sm text-[#9ca6ba] mt-1">Ray-tracing, 4K textures, and immersive audio.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- System Requirements -->
+<div class="flex flex-col gap-6">
+<h3 class="text-2xl font-bold uppercase tracking-tight border-l-4 border-primary pl-4">System Requirements</h3>
+<!-- Tabs -->
+<div class="flex border-b border-[#282e39]">
+<button class="px-6 py-3 text-white border-b-2 border-primary font-bold">Windows</button>
+<button class="px-6 py-3 text-[#9ca6ba] hover:text-white font-medium">macOS</button>
+<button class="px-6 py-3 text-[#9ca6ba] hover:text-white font-medium">SteamOS</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-sm">
+<!-- Minimum -->
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold text-lg">Minimum</h4>
+<div class="flex flex-col gap-3 text-[#9ca6ba]">
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>OS</span> <span class="text-white text-right">Windows 10 64-bit</span>
+</div>
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>Processor</span> <span class="text-white text-right">Intel Core i5-8400</span>
+</div>
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>Memory</span> <span class="text-white text-right">12 GB RAM</span>
+</div>
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>Graphics</span> <span class="text-white text-right">NVIDIA GTX 1060 6GB</span>
+</div>
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>Storage</span> <span class="text-white text-right">70 GB available space</span>
+</div>
+</div>
+</div>
+<!-- Recommended -->
+<div class="flex flex-col gap-4">
+<h4 class="text-primary font-bold text-lg">Recommended</h4>
+<div class="flex flex-col gap-3 text-[#9ca6ba]">
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>OS</span> <span class="text-white text-right">Windows 11 64-bit</span>
+</div>
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>Processor</span> <span class="text-white text-right">Intel Core i7-12700K</span>
+</div>
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>Memory</span> <span class="text-white text-right">32 GB RAM</span>
+</div>
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>Graphics</span> <span class="text-white text-right">NVIDIA RTX 4070</span>
+</div>
+<div class="flex justify-between border-b border-[#282e39] pb-2">
+<span>Storage</span> <span class="text-white text-right">70 GB SSD</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Reviews -->
+<div class="flex flex-col gap-6">
+<div class="flex items-center justify-between">
+<h3 class="text-2xl font-bold uppercase tracking-tight border-l-4 border-primary pl-4">Player Reviews</h3>
+<button class="text-primary text-sm font-bold hover:underline">View All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Review Card 1 -->
+<div class="bg-card-dark p-6 rounded-lg border border-card-border flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-gray-600" data-alt="Reviewer avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCndKTKuyAEpE4GYQBBVk5MybcSrfg69vwiB_1mXbTTlNHkGLl6Y1-1V06pPL15xS6JdLsQtsbErxBeMijtkYablMz5NbAxwtgJWkCAvdvgPNJvA9ubwPo6LoYcjZcZcDaJrVdFS4i8I9In6EbpylSnGPPcGO5X71S2qBpUXStHwRzsWaqLKyE8rh3KnpBxUrJHCHogo3p7VU4sMInqdAq7_96EjBHAz2NrOPWic6CGzNzemeN6nKxcR5I_XQdpFcB7QBbrV2yqImhF'); background-size: cover;"></div>
+<div>
+<p class="font-bold text-white text-sm">NeonNinja</p>
+<p class="text-xs text-[#9ca6ba]">Played 45h</p>
+</div>
+</div>
+<div class="flex text-[#0bda5e]">
+<span class="material-symbols-outlined text-sm">thumb_up</span>
+</div>
+</div>
+<p class="text-gray-300 text-sm leading-relaxed">
+                                    "Absolutely stunning visuals and the combat feels incredibly visceral. The story hooks you from the start. A few bugs here and there but nothing game breaking. 9/10."
+                                </p>
+</div>
+<!-- Review Card 2 -->
+<div class="bg-card-dark p-6 rounded-lg border border-card-border flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-gray-600" data-alt="Reviewer avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBvNbX1hnokcWwON1dV-ErvQjAqEBYvHn6qSP176_7wi0birCGo0yLEMwaJOnA7fmvUHYPHEE4SSyMR256VdiacgLM7SqOnGxJKBZVn7llX2eYlzCe-mzDZCXxLzxe6zdIdWYCsJFyUPMSQwWNEzUzPUtLZFCir1zoJS7i-TFY_6qWMHQbU-GRuSdJwtfaixmb2kg96Ao3dUftcEzM1pE889WJdnwwcGexc_rTjieD-DcdHLqgERzioDJ0aowrwqCElKaQfMx1Apt-k'); background-size: cover;"></div>
+<div>
+<p class="font-bold text-white text-sm">CyberPunk_Fan</p>
+<p class="text-xs text-[#9ca6ba]">Played 120h</p>
+</div>
+</div>
+<div class="flex text-[#0bda5e]">
+<span class="material-symbols-outlined text-sm">thumb_up</span>
+</div>
+</div>
+<p class="text-gray-300 text-sm leading-relaxed">
+                                    "Best open world experience since the classics. The city feels alive. Just wish the driving mechanics were a bit tighter."
+                                </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (Sticky Purchase Sidebar) -->
+<div class="lg:col-span-4 relative">
+<div class="sticky top-24 flex flex-col gap-4">
+<!-- Purchase Module -->
+<div class="bg-card-dark border border-card-border rounded-xl p-6 shadow-2xl flex flex-col gap-6">
+<div class="flex items-center justify-between pb-4 border-b border-[#282e39]">
+<h2 class="text-xl font-bold">Select Edition</h2>
+<a class="text-xs text-[#9ca6ba] underline" href="#">Compare</a>
+</div>
+<!-- Edition Selector -->
+<div class="flex flex-col gap-3">
+<!-- Standard -->
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="edition" type="radio"/>
+<div class="p-4 rounded-lg border-2 border-[#282e39] bg-[#101622] peer-checked:border-primary peer-checked:bg-primary/5 transition-all hover:border-gray-500">
+<div class="flex justify-between items-center mb-1">
+<span class="font-bold text-white">Standard Edition</span>
+<span class="font-display font-bold text-lg">$59.99</span>
+</div>
+<p class="text-xs text-[#9ca6ba]">Base Game</p>
+</div>
+</label>
+<!-- Deluxe -->
+<label class="cursor-pointer relative group">
+<input checked="" class="peer sr-only" name="edition" type="radio"/>
+<div class="p-4 rounded-lg border-2 border-primary bg-primary/10 transition-all shadow-[0_0_15px_rgba(13,89,242,0.15)] relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-white text-[10px] font-bold px-2 py-0.5 rounded-bl">RECOMMENDED</div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-bold text-white text-primary">Deluxe Edition</span>
+<div class="flex flex-col items-end">
+<span class="text-xs text-[#9ca6ba] line-through">$89.99</span>
+<span class="font-display font-bold text-lg text-white">$69.99</span>
+</div>
+</div>
+<p class="text-xs text-gray-300">Base Game + Season Pass + Artbook</p>
+</div>
+</label>
+<!-- Ultimate -->
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="edition" type="radio"/>
+<div class="p-4 rounded-lg border-2 border-[#282e39] bg-[#101622] peer-checked:border-primary peer-checked:bg-primary/5 transition-all hover:border-gray-500">
+<div class="flex justify-between items-center mb-1">
+<span class="font-bold text-white">Ultimate Edition</span>
+<span class="font-display font-bold text-lg">$99.99</span>
+</div>
+<p class="text-xs text-[#9ca6ba]">Everything + Exclusive Skins</p>
+</div>
+</label>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-3 mt-2">
+<button class="w-full h-14 bg-primary hover:bg-primary-hover text-white font-bold text-lg rounded-lg shadow-lg shadow-primary/25 transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+<span>Purchase Now</span>
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="w-full h-12 bg-[#282e39] hover:bg-[#3b4354] text-white font-bold text-sm rounded-lg transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+<span>Add to Wishlist</span>
+</button>
+</div>
+<!-- Guarantee -->
+<div class="flex items-center justify-center gap-2 text-[#9ca6ba] text-xs">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>14-day money back guarantee</span>
+</div>
+</div>
+<!-- Game Info Card -->
+<div class="bg-card-dark border border-card-border rounded-xl p-6 flex flex-col gap-4 text-sm">
+<div class="flex justify-between items-center border-b border-[#282e39] pb-3">
+<span class="text-[#9ca6ba]">Developer</span>
+<span class="text-white font-medium hover:text-primary cursor-pointer">Neon Forge Games</span>
+</div>
+<div class="flex justify-between items-center border-b border-[#282e39] pb-3">
+<span class="text-[#9ca6ba]">Publisher</span>
+<span class="text-white font-medium hover:text-primary cursor-pointer">Future Corp</span>
+</div>
+<div class="flex justify-between items-center pb-1">
+<span class="text-[#9ca6ba]">Platform</span>
+<div class="flex gap-2 text-white">
+<span class="material-symbols-outlined text-[18px]" title="Windows">desktop_windows</span>
+<span class="material-symbols-outlined text-[18px]" title="Console">gamepad</span>
+</div>
+</div>
+<div class="mt-2 pt-4 border-t border-[#282e39]">
+<p class="text-xs text-[#9ca6ba] mb-2">Tags:</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-[#282e39] rounded text-xs text-white hover:bg-[#3b4354] cursor-pointer transition-colors">FPS</span>
+<span class="px-2 py-1 bg-[#282e39] rounded text-xs text-white hover:bg-[#3b4354] cursor-pointer transition-colors">Cyberpunk</span>
+<span class="px-2 py-1 bg-[#282e39] rounded text-xs text-white hover:bg-[#3b4354] cursor-pointer transition-colors">Sci-Fi</span>
+<span class="px-2 py-1 bg-[#282e39] rounded text-xs text-white hover:bg-[#3b4354] cursor-pointer transition-colors">Story Rich</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Games Carousel -->
+<div class="mt-24 mb-10">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-2xl font-bold uppercase tracking-tight border-l-4 border-primary pl-4">You May Also Like</h3>
+<div class="flex gap-2">
+<button class="size-10 rounded-full border border-[#3b4354] flex items-center justify-center hover:bg-[#282e39] text-white transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="size-10 rounded-full border border-[#3b4354] flex items-center justify-center hover:bg-[#282e39] text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<!-- Game Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden relative mb-3">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover art for Void Runner game" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrjAbuE9XkyGLYaErerZ-h2cI2HrRMfUTXSvTVO_ouqXdlaAUDv1pqr9fdcWMduunv_P5DzZv0_TraBGp8UUuv4S6wKCQHmBGYQ7sWmXOIl_XWzxSNTy_dsjMQ_Db9YDWhSO71Ang6IkCvoskBv52fcoeABIWqm-kFxgEgca80OFnITKiAwMoC6Td4VLouvHBPQy6KPj9jpwGgi9BdccSoQtCwK2WMaWzXwWKqODrT95EvBD61AqdUsqlQyA14fNlrTmmFTHOz8Gd-"/>
+<div class="absolute top-2 right-2 bg-black/80 px-2 py-1 rounded text-xs font-bold text-[#0bda5e]">-20%</div>
+</div>
+<h4 class="font-bold text-white truncate group-hover:text-primary transition-colors">Void Runner</h4>
+<p class="text-sm text-[#9ca6ba]">$39.99</p>
+</div>
+<!-- Game Item 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden relative mb-3">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover art for Neon Nights game" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJttvSsKHCrmGqI4I3gaMDtdYhPFsyRcGWlpGJ7bZTCpDwpqE1a0ABFb6qndC5wajuOJtjWnIwX0WX_3nEkrjNl85ITjXILUoRuWSge5bDQC9m1EdBFKZYRB5sLNKXQlHSat1j0BfDcpIW_HQfwF0pwITipd3EXfhOjMNaAtiQxuF91o0d18Nv9gVueJpdrYcR8hq7Bc7i5ajmqQyoUF-mAm6xyvjE1zExBAdDHRLSUsYowbnWGc9NJDR4ee4g9cOP7NIdI-TjbP9P"/>
+</div>
+<h4 class="font-bold text-white truncate group-hover:text-primary transition-colors">Neon Nights</h4>
+<p class="text-sm text-[#9ca6ba]">$49.99</p>
+</div>
+<!-- Game Item 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden relative mb-3">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover art for Star Command game" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE88Dgcg5MY7sYkaeqTAnne5F8SnJKBb3AwdJ9SAK45myLqezLAkMng_eHo_By-DxrewxkkFKhnmZ_b8p7y_aTGNNvuW3vGJYYAiztLEWlHS0Kl6RAiWDoHKCtxisfGZMt7SmhNqZxZ_sOt1mjf538n3GVUucSqTCbU5UIpBUXfK6kLP0YfHXyvP8Q402egXTEuYhiVBq4yEo2IuwyHoGI2jc6InG-N7nlbNUMYvxahoVAOvXwPOgyiMwJp7RDvOoWBwyBYTxFtMsx"/>
+</div>
+<h4 class="font-bold text-white truncate group-hover:text-primary transition-colors">Star Command</h4>
+<p class="text-sm text-[#9ca6ba]">$59.99</p>
+</div>
+<!-- Game Item 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden relative mb-3">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover art for Apex Legends Legacy game" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAir7rinSO6parGqjurT0d1XoIVS93e3XJc5X3fAUrkUV_8GOQJBraF9aNHlS7yZ5COi0368A2abUAm667A9VwEmqcI4K3r5xFLB2kgBRPtluhma3WMGqR7UqtmCTXOCNpPiXFG19Ba3ViQfasRlsSbQlqOTC1TVlJ1EDkUJdMBWA2yxzGpEcqLdVrggRhnUIw7qml4xaRcZ345UoM4bGnXW0mtxZY8ETdfyR0_lH9TwU2fsd7OM5ykaxLPb7X7L1n_VCeHCDhBI7gl"/>
+<div class="absolute top-2 right-2 bg-black/80 px-2 py-1 rounded text-xs font-bold text-white">Free</div>
+</div>
+<h4 class="font-bold text-white truncate group-hover:text-primary transition-colors">Apex Legends: Legacy</h4>
+<p class="text-sm text-[#9ca6ba]">Free to Play</p>
+</div>
+<!-- Game Item 5 (Hidden on mobile/tablet sometimes) -->
+<div class="hidden lg:block group cursor-pointer">
+<div class="aspect-[3/4] rounded-lg overflow-hidden relative mb-3">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover art for Battle Mech game" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmcz553-Ryou2rIiVcchyt7E5QtzqyWS3zyQYRopFL7DPqdNvMx4pVIRqxJhdm9xqO-fCwDz-CEI5prdt8k2CmrSDBB-8BeWqJM8wZYJ0sVUAEHGZAyaQ52fwVq2AVQmkkPd7e6e3BV-BSRNcKhsNu3jMMWdZSE9QrFV2m5-EqC1FmeZWka_z6NLszGONLgCsqtsVh8e8-ujM9Fl7Vw7nqvVSfxqRXYuA-SibzdN_IA53KKNkr_uqdr4YlbDKmN3MG5dniIL5Aw7mF"/>
+</div>
+<h4 class="font-bold text-white truncate group-hover:text-primary transition-colors">Battle Mech</h4>
+<p class="text-sm text-[#9ca6ba]">$29.99</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0b0e14] border-t border-[#282e39] py-12">
+<div class="max-w-[1440px] mx-auto px-4 lg:px-10 flex flex-col md:flex-row justify-between gap-10">
+<div class="flex flex-col gap-4 max-w-sm">
+<div class="flex items-center gap-2 text-white">
+<div class="size-6 text-primary">
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold">GameStore</h2>
+</div>
+<p class="text-[#9ca6ba] text-sm">The ultimate destination for gaming. Discover, play, and connect with millions of players worldwide.</p>
+<div class="flex gap-4 mt-2">
+<a class="text-[#9ca6ba] hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-[#9ca6ba] hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">chat_bubble</span></a>
+<a class="text-[#9ca6ba] hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">rss_feed</span></a>
+</div>
+</div>
+<div class="flex flex-wrap gap-12 lg:gap-24">
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-bold uppercase text-sm tracking-wider">Store</h5>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Browse</a>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">New Releases</a>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Top Sellers</a>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Discounts</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-bold uppercase text-sm tracking-wider">Support</h5>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Help Center</a>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Refund Policy</a>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Report a Bug</a>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Contact Us</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-bold uppercase text-sm tracking-wider">Legal</h5>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Terms of Service</a>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Privacy Policy</a>
+<a class="text-[#9ca6ba] hover:text-primary text-sm" href="#">Cookie Policy</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto px-4 lg:px-10 mt-12 pt-8 border-t border-[#1b1f27] text-center md:text-left">
+<p class="text-[#586174] text-xs">© 2023 GameStore Inc. All rights reserved. All trademarks are property of their respective owners.</p>
+</div>
+</footer>
+</body></html>

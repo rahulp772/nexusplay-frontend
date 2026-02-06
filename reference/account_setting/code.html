@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Account Settings - Nexus Gaming</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "card-dark": "#18202f",
+                        "input-dark": "#282e39",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar for a gaming feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #111318;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #282e39;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3d4655;
+        }
+
+        .glass-card {
+            background: rgba(24, 32, 47, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden antialiased selection:bg-primary selection:text-white">
+    <!-- Top Navigation -->
+    <header
+        class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#282e39] bg-[#111318]/90 backdrop-blur-md px-4 sm:px-10 py-3">
+        <div class="flex items-center gap-4 text-white">
+            <div class="size-8 text-primary">
+                <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z"
+                        fill-rule="evenodd"></path>
+                </svg>
+            </div>
+            <h2 class="text-white text-xl font-bold leading-tight tracking-wider">NexusPlay</h2>
+        </div>
+        <div class="flex flex-1 justify-end gap-4 sm:gap-8 items-center">
+            <!-- Search Bar (Hidden on Mobile) -->
+            <label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+                <div class="flex w-full flex-1 items-stretch rounded-xl h-full group">
+                    <div
+                        class="text-[#9ca6ba] group-focus-within:text-primary transition-colors flex border-none bg-[#282e39] items-center justify-center pl-4 rounded-l-xl border-r-0">
+                        <span class="material-symbols-outlined">search</span>
+                    </div>
+                    <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-white focus:outline-0 focus:ring-0 border-none bg-[#282e39] focus:border-none h-full placeholder:text-[#9ca6ba] px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal transition-all"
+                        placeholder="Search games, friends..." value="" />
+                </div>
+            </label>
+            <!-- Action Buttons -->
+            <div class="flex gap-2">
+                <button
+                    class="flex items-center justify-center overflow-hidden rounded-xl size-10 bg-[#282e39] hover:bg-[#323945] text-white transition-colors">
+                    <span class="material-symbols-outlined text-[20px]">notifications</span>
+                </button>
+                <button
+                    class="flex items-center justify-center overflow-hidden rounded-xl size-10 bg-[#282e39] hover:bg-[#323945] text-white transition-colors">
+                    <span class="material-symbols-outlined text-[20px]">settings</span>
+                </button>
+            </div>
+            <!-- Avatar -->
+            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-[#282e39] cursor-pointer hover:border-primary transition-colors"
+                data-alt="User profile avatar showing a stylized cyberpunk character"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpyN7HEo-z89m2H5Y90qRXeZWZYRl8IzNkC8LjaeVB3EQbxeRkX20hwZtagrUiRxi524Yv1C5zitAMvfpwPfL_EzD1aDsnpBQXYC11MIaFxWm26NZ09zaH8Pf30rpQp1jxGL9RpRBRP89py_6xBhpO5PvbCQtwvm4dMEibvOS8dTZ8MJG53DD26LgV6xxft7xscuj01qwi4-0_1FptWkupQ8brK13d9ap-eHLdAhgVDCiczWhVqqL_pmx-31mYsQykMEAWnpK142jk");'>
+            </div>
+        </div>
+    </header>
+    <div class="flex min-h-[calc(100vh-65px)] relative">
+        <!-- Sidebar Navigation -->
+        <aside
+            class="hidden lg:flex w-72 flex-col gap-4 border-r border-[#282e39] bg-[#111318] p-4 fixed h-[calc(100vh-65px)] overflow-y-auto">
+            <!-- User Summary -->
+            <div class="flex items-center gap-4 p-2 mb-2">
+                <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12 ring-2 ring-primary/50"
+                    data-alt="CyberWolf99 profile avatar small"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9F33JVnehAiT6cmi84fEO8UTwGWWqfsGxUKiT443N40sKZn9d0YqiDJHVkEGNdF57SrIypYS-MXnwWjnKdxec7chn32SFd0unIUcMTyu0dsbieqTtT-J0I_SEssa7upWxw0389MtA4VXULQQVCIbRkB6qSbPZUfXWIL8j4DjEc9dkWEMffvFUJWeujoIn7uWOLvZIHoxBzBQi1oq0ljc3t6Q6JkVxsxhO2ghocp2wAs-bvZ_pQpBmbKB55FinY_iUCZrtcIupnu6Q");'>
+                </div>
+                <div class="flex flex-col">
+                    <h1 class="text-white text-base font-bold tracking-wide">CyberWolf99</h1>
+                    <p class="text-primary text-xs font-medium uppercase tracking-wider">Elite Member</p>
+                </div>
+            </div>
+            <!-- Nav Links -->
+            <nav class="flex flex-col gap-2">
+                <p class="px-4 text-xs font-bold text-[#6b7280] uppercase tracking-widest mt-4 mb-2">Account</p>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary/10 border-l-4 border-primary text-white transition-all"
+                    href="#">
+                    <span class="material-symbols-outlined filled">person</span>
+                    <p class="text-sm font-bold">General Profile</p>
+                </a>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#9ca6ba] hover:bg-[#282e39] hover:text-white transition-all group"
+                    href="#">
+                    <span class="material-symbols-outlined group-hover:text-primary transition-colors">link</span>
+                    <p class="text-sm font-medium">Linked Accounts</p>
+                </a>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#9ca6ba] hover:bg-[#282e39] hover:text-white transition-all group"
+                    href="#">
+                    <span class="material-symbols-outlined group-hover:text-primary transition-colors">shield</span>
+                    <p class="text-sm font-medium">Security &amp; Password</p>
+                </a>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#9ca6ba] hover:bg-[#282e39] hover:text-white transition-all group"
+                    href="#">
+                    <span class="material-symbols-outlined group-hover:text-primary transition-colors">lock</span>
+                    <p class="text-sm font-medium">Privacy</p>
+                </a>
+                <p class="px-4 text-xs font-bold text-[#6b7280] uppercase tracking-widest mt-6 mb-2">System</p>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#9ca6ba] hover:bg-[#282e39] hover:text-white transition-all group"
+                    href="#">
+                    <span
+                        class="material-symbols-outlined group-hover:text-primary transition-colors">notifications</span>
+                    <p class="text-sm font-medium">Notifications</p>
+                </a>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#9ca6ba] hover:bg-[#282e39] hover:text-white transition-all group"
+                    href="#">
+                    <span class="material-symbols-outlined group-hover:text-primary transition-colors">language</span>
+                    <p class="text-sm font-medium">Language &amp; Region</p>
+                </a>
+            </nav>
+            <div class="mt-auto">
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-red-400 hover:bg-red-900/20 hover:text-red-300 transition-all"
+                    href="#">
+                    <span class="material-symbols-outlined">logout</span>
+                    <p class="text-sm font-bold">Log Out</p>
+                </a>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <main class="flex-1 lg:ml-72 p-4 sm:p-8 md:p-12 max-w-[1400px] mx-auto w-full">
+            <!-- Breadcrumb / Mobile Title -->
+            <div class="mb-8 flex items-center gap-2 text-[#9ca6ba] text-sm lg:hidden">
+                <span>Account</span>
+                <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+                <span class="text-white font-medium">Profile Settings</span>
+            </div>
+            <!-- Profile Hero Section -->
+            <section class="relative mb-8 rounded-2xl overflow-hidden bg-[#18202f]">
+                <!-- Background Banner -->
+                <div class="h-48 w-full bg-cover bg-center"
+                    data-alt="Abstract dark blue geometric gaming banner background"
+                    style="background-image: linear-gradient(to bottom, transparent, #18202f), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCKRzAthAFlDG1ylCjZXoyWb1lSoeZuf2ykmgths85flReljFhlK5NbluqyGq7Sf1PXSrXp0smJME_WLzouOGl9SjtCx_-vdWGN9LAmFlqVNzIiLcfKKxluRLr-HfrDYccxMuM9IRC6jCr5vRpaY_qiLDZkDe2J_5Px_8ix4jdgPmUXOrz3oDD1w00cUTA77e7OoPsQ4avg18gLz38nG4gnBdUVgkC306cEIInv-7WxzGb6_tC-dZLg3rdfhAIhRJsDasHmb5OwfqFC');">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#18202f] to-transparent"></div>
+                </div>
+                <div class="px-6 pb-6 relative -mt-16 flex flex-col md:flex-row items-end md:items-center gap-6">
+                    <div class="relative group cursor-pointer">
+                        <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-32 border-4 border-[#18202f] shadow-xl group-hover:opacity-90 transition-opacity"
+                            data-alt="Close up of a 3d rendered cyberpunk character face"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDz5JaGzrOSwGv-h4JFsYp6AlfEjQAAfhzHH0f2cY44P4h-R0_GaPnz2JkXmRFn-sFrJGXM4DOHqrHWz9JGUQdG5uhs6VjWegNZLsc-WkNYAVgpzGrSYSjNzyA3IPiDnTJQsjxD7rxFzb4qE2Hn09HwcPlE0Ps7-LJpChHwzvvR9zePkxirgxPplFjWZUQiBonVVREytwt3lbrhz4NiSsqysw1tltq_g25zqhWABm1Pf6Op18u11DcwjdhnDYpOZH0RQ48u0L9ysP6f");'>
+                        </div>
+                        <div
+                            class="absolute bottom-1 right-1 bg-primary rounded-full p-1.5 border-2 border-[#18202f] text-white">
+                            <span class="material-symbols-outlined text-[18px]">edit</span>
+                        </div>
+                    </div>
+                    <div class="flex-1 pb-2">
+                        <h2 class="text-3xl font-bold text-white mb-1">CyberWolf99</h2>
+                        <div class="flex items-center gap-4 text-[#9ca6ba]">
+                            <span class="flex items-center gap-1 text-sm"><span
+                                    class="material-symbols-outlined text-[16px]">calendar_month</span> Joined
+                                2021</span>
+                            <span class="flex items-center gap-1 text-sm"><span
+                                    class="material-symbols-outlined text-[16px]">location_on</span> New York,
+                                USA</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-3 mb-2 w-full md:w-auto">
+                        <button
+                            class="flex-1 md:flex-none h-10 px-5 bg-[#282e39] hover:bg-[#3d4655] text-white rounded-lg font-bold text-sm transition-colors flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined text-[18px]">visibility</span> Public View
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <!-- Settings Form Grid -->
+            <div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
+                <!-- Left Column: Personal Info -->
+                <div class="xl:col-span-2 space-y-8">
+                    <!-- Basic Info Card -->
+                    <div class="glass-card rounded-2xl p-6 md:p-8">
+                        <div class="flex items-center justify-between mb-6">
+                            <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">badge</span>
+                                Identity
+                            </h3>
+                            <span
+                                class="text-xs font-medium text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">Profile
+                                Active</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <label class="flex flex-col gap-2">
+                                <span class="text-[#9ca6ba] text-sm font-medium">Gamertag</span>
+                                <input
+                                    class="w-full h-12 rounded-lg bg-[#282e39] border border-transparent focus:border-primary focus:ring-1 focus:ring-primary text-white px-4 outline-none transition-all placeholder:text-gray-600 font-display"
+                                    type="text" value="CyberWolf99" />
+                            </label>
+                            <label class="flex flex-col gap-2">
+                                <span class="text-[#9ca6ba] text-sm font-medium">Real Name</span>
+                                <input
+                                    class="w-full h-12 rounded-lg bg-[#282e39] border border-transparent focus:border-primary focus:ring-1 focus:ring-primary text-white px-4 outline-none transition-all placeholder:text-gray-600 font-display"
+                                    type="text" value="Alex Chen" />
+                            </label>
+                            <label class="flex flex-col gap-2 md:col-span-2">
+                                <span class="text-[#9ca6ba] text-sm font-medium">Bio</span>
+                                <textarea
+                                    class="w-full h-24 rounded-lg bg-[#282e39] border border-transparent focus:border-primary focus:ring-1 focus:ring-primary text-white p-4 outline-none transition-all placeholder:text-gray-600 resize-none font-display leading-relaxed">Competitive FPS player and RPG enthusiast. Always looking for a squad for the weekend raids. #NexusElite</textarea>
+                                <span class="text-xs text-[#5e6678] text-right">124/300 characters</span>
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Contact Info Card -->
+                    <div class="glass-card rounded-2xl p-6 md:p-8">
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary">contact_mail</span>
+                            Contact Details
+                        </h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <label class="flex flex-col gap-2">
+                                <span class="text-[#9ca6ba] text-sm font-medium">Email Address</span>
+                                <div class="relative">
+                                    <span
+                                        class="material-symbols-outlined absolute left-3 top-3 text-[#5e6678]">mail</span>
+                                    <input
+                                        class="w-full h-12 rounded-lg bg-[#282e39] border border-transparent focus:border-primary focus:ring-1 focus:ring-primary text-white pl-10 pr-4 outline-none transition-all placeholder:text-gray-600 font-display"
+                                        type="email" value="alex.chen@example.com" />
+                                </div>
+                            </label>
+                            <label class="flex flex-col gap-2">
+                                <span class="text-[#9ca6ba] text-sm font-medium">Phone (Optional)</span>
+                                <div class="relative">
+                                    <span
+                                        class="material-symbols-outlined absolute left-3 top-3 text-[#5e6678]">smartphone</span>
+                                    <input
+                                        class="w-full h-12 rounded-lg bg-[#282e39] border border-transparent focus:border-primary focus:ring-1 focus:ring-primary text-white pl-10 pr-4 outline-none transition-all placeholder:text-gray-600 font-display"
+                                        type="tel" value="+1 (555) 000-0000" />
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Action Bar -->
+                    <div class="flex justify-end pt-4 pb-12">
+                        <button
+                            class="h-12 px-8 rounded-lg bg-primary hover:bg-blue-600 text-white font-bold tracking-wide transition-all shadow-lg shadow-primary/25 active:scale-95">
+                            Save Changes
+                        </button>
+                    </div>
+                </div>
+                <!-- Right Column: Linked Accounts & Status -->
+                <div class="space-y-8">
+                    <!-- Linked Accounts -->
+                    <div class="glass-card rounded-2xl p-6">
+                        <h3 class="text-lg font-bold text-white mb-4">Linked Platforms</h3>
+                        <p class="text-sm text-[#9ca6ba] mb-6">Connect your accounts to sync achievements and friends.
+                        </p>
+                        <div class="flex flex-col gap-3">
+                            <!-- Steam (Connected) -->
+                            <div
+                                class="flex items-center justify-between p-3 rounded-lg bg-[#282e39] border border-emerald-500/30 group cursor-pointer hover:bg-[#323945] transition-colors">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="size-10 rounded-full bg-[#171a21] flex items-center justify-center text-white">
+                                        <!-- Using generic icon for brand -->
+                                        <span class="material-symbols-outlined">videogame_asset</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-white font-bold text-sm">Steam</p>
+                                        <p class="text-emerald-400 text-xs">Connected as CyberWolf</p>
+                                    </div>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-[#5e6678] hover:text-red-400 transition-colors">link_off</span>
+                            </div>
+                            <!-- Twitch (Connected) -->
+                            <div
+                                class="flex items-center justify-between p-3 rounded-lg bg-[#282e39] border border-purple-500/30 group cursor-pointer hover:bg-[#323945] transition-colors">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="size-10 rounded-full bg-[#6441a5] flex items-center justify-center text-white">
+                                        <span class="material-symbols-outlined">cast</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-white font-bold text-sm">Twitch</p>
+                                        <p class="text-purple-400 text-xs">Connected</p>
+                                    </div>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-[#5e6678] hover:text-red-400 transition-colors">link_off</span>
+                            </div>
+                            <!-- Discord (Not Connected) -->
+                            <div
+                                class="flex items-center justify-between p-3 rounded-lg bg-[#282e39]/50 border border-transparent group cursor-pointer hover:bg-[#282e39] transition-colors">
+                                <div
+                                    class="flex items-center gap-3 opacity-70 group-hover:opacity-100 transition-opacity">
+                                    <div
+                                        class="size-10 rounded-full bg-[#5865F2] flex items-center justify-center text-white">
+                                        <span class="material-symbols-outlined">forum</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-white font-bold text-sm">Discord</p>
+                                        <p class="text-[#5e6678] text-xs">Not connected</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="text-xs bg-[#111318] text-white px-3 py-1.5 rounded hover:bg-primary transition-colors">Connect</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Quick Privacy Settings -->
+                    <div class="glass-card rounded-2xl p-6">
+                        <h3 class="text-lg font-bold text-white mb-4">Quick Privacy</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex flex-col">
+                                    <span class="text-white text-sm font-medium">Online Status</span>
+                                    <span class="text-[#5e6678] text-xs">Visible to friends</span>
+                                </div>
+                                <!-- Toggle Switch -->
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input checked="" class="sr-only peer" type="checkbox" value="" />
+                                    <div
+                                        class="w-11 h-6 bg-gray-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary">
+                                    </div>
+                                </label>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex flex-col">
+                                    <span class="text-white text-sm font-medium">Game Activity</span>
+                                    <span class="text-[#5e6678] text-xs">Show current game</span>
+                                </div>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input checked="" class="sr-only peer" type="checkbox" value="" />
+                                    <div
+                                        class="w-11 h-6 bg-gray-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary">
+                                    </div>
+                                </label>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex flex-col">
+                                    <span class="text-white text-sm font-medium">Allow Friend Requests</span>
+                                    <span class="text-[#5e6678] text-xs">From everyone</span>
+                                </div>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input class="sr-only peer" type="checkbox" value="" />
+                                    <div
+                                        class="w-11 h-6 bg-gray-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary">
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

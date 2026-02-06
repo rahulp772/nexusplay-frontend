@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Nexus Gaming Platform</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "card-dark": "#182234",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #101622;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #222f49;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0d59f2;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(0deg, #101622 0%, rgba(16, 22, 34, 0.8) 20%, rgba(16, 22, 34, 0) 100%);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px -10px rgba(13, 89, 242, 0.3);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden selection:bg-primary selection:text-white">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 w-full border-b border-[#222f49] bg-[#101622]/80 backdrop-blur-md">
+        <div class="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-6 lg:px-10">
+            <div class="flex items-center gap-4 text-white">
+                <div class="size-8 text-primary">
+                    <svg class="h-full w-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path clip-rule="evenodd"
+                            d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z"
+                            fill="currentColor" fill-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <h2 class="text-2xl font-bold leading-tight tracking-tight">NexusPlay</h2>
+            </div>
+            <div class="hidden lg:flex flex-1 justify-center gap-8">
+                <a class="text-white hover:text-primary transition-colors text-sm font-bold uppercase tracking-wide leading-normal"
+                    href="#">Games</a>
+                <a class="text-white hover:text-primary transition-colors text-sm font-bold uppercase tracking-wide leading-normal"
+                    href="#">Store</a>
+                <a class="text-white hover:text-primary transition-colors text-sm font-bold uppercase tracking-wide leading-normal"
+                    href="#">News</a>
+                <a class="text-white hover:text-primary transition-colors text-sm font-bold uppercase tracking-wide leading-normal"
+                    href="#">Community</a>
+                <a class="text-white hover:text-primary transition-colors text-sm font-bold uppercase tracking-wide leading-normal"
+                    href="#">Support</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <button
+                    class="flex items-center justify-center rounded-lg h-10 w-10 text-white hover:bg-[#222f49] transition-colors">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+                <button
+                    class="flex items-center justify-center rounded-lg h-10 w-10 text-white hover:bg-[#222f49] transition-colors relative">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span class="absolute top-2 right-2 h-2 w-2 rounded-full bg-primary ring-2 ring-[#101622]"></span>
+                </button>
+                <button
+                    class="hidden sm:flex h-10 items-center justify-center rounded-lg bg-primary px-6 text-sm font-bold tracking-wide text-white hover:bg-blue-600 transition-all shadow-[0_0_15px_rgba(13,89,242,0.5)] hover:shadow-[0_0_25px_rgba(13,89,242,0.6)]">
+                    LOG IN
+                </button>
+                <button
+                    class="lg:hidden flex items-center justify-center rounded-lg h-10 w-10 text-white hover:bg-[#222f49] transition-colors">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="relative h-[85vh] min-h-[600px] w-full overflow-hidden group">
+        <!-- Background Image -->
+        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-[20s] ease-linear group-hover:scale-105"
+            data-alt="Futuristic cyberpunk city street with neon lights at night"
+            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCoE8kIV5Qhd2WfXjp9wpvWS0ROWJjSWK5Gxz3WUhIlnGs0JQU4UkZjh_MOGyWYs9mRYuUZXkb592jElLfDuV5pMDKs3vHzaHy3kcQuvX50NFDWEU9XbqgScoTIwnHc--rC4KP0ziuSb_5Pb9z2AtomueUf0Me7sdfCtFtX3B0Qh6bszYbFaeJkOwioqNXtjrtmmDNTw6Y56YSuMuEDrCsYL11L0yUATTqQtbYSoUC3UYsMb_AgCmN7KyoB6smfAc4ZN_2yGplMdHB9");'>
+        </div>
+        <!-- Gradient Overlay -->
+        <div class="hero-gradient absolute inset-0"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#101622] via-[#101622]/50 to-transparent opacity-80"></div>
+        <!-- Content -->
+        <div class="relative z-10 flex h-full max-w-[1440px] mx-auto flex-col justify-end px-6 pb-20 lg:px-10 lg:pb-24">
+            <div class="max-w-3xl animate-fade-in-up">
+                <div
+                    class="mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white backdrop-blur-sm border border-white/20">
+                    <span class="inline-block h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+                    Available Now
+                </div>
+                <h1
+                    class="mb-4 text-5xl font-black uppercase leading-none tracking-tighter text-white sm:text-7xl lg:text-8xl">
+                    Cyberpunk <br />
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-white">Revolution</span>
+                </h1>
+                <p class="mb-8 max-w-xl text-lg text-gray-300 sm:text-xl leading-relaxed">
+                    Dive into a dystopian future where technology and humanity collide. Experience the ultimate
+                    open-world RPG with ray-tracing overdrive.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button
+                        class="flex h-14 min-w-[180px] items-center justify-center gap-2 rounded-lg bg-primary px-8 text-base font-bold uppercase tracking-wider text-white transition-all hover:bg-blue-600 hover:scale-105 shadow-[0_0_20px_rgba(13,89,242,0.4)]">
+                        <span class="material-symbols-outlined">play_arrow</span>
+                        Play Now
+                    </button>
+                    <button
+                        class="flex h-14 min-w-[180px] items-center justify-center gap-2 rounded-lg border border-white/30 bg-white/5 px-8 text-base font-bold uppercase tracking-wider text-white backdrop-blur-sm transition-all hover:bg-white/10 hover:border-white">
+                        <span class="material-symbols-outlined">videocam</span>
+                        Watch Trailer
+                    </button>
+                </div>
+            </div>
+            <!-- Slide Indicators -->
+            <div class="absolute bottom-8 right-10 flex gap-2">
+                <div class="h-1.5 w-8 rounded-full bg-primary"></div>
+                <div class="h-1.5 w-8 rounded-full bg-white/20 hover:bg-white/40 cursor-pointer transition-colors">
+                </div>
+                <div class="h-1.5 w-8 rounded-full bg-white/20 hover:bg-white/40 cursor-pointer transition-colors">
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Main Layout Container -->
+    <div class="mx-auto flex max-w-[1440px] flex-col px-6 py-12 lg:px-10 gap-16">
+        <!-- Trending Section -->
+        <section>
+            <div class="mb-8 flex items-end justify-between">
+                <h2 class="text-3xl font-bold leading-tight tracking-tight text-white md:text-4xl">Trending Now</h2>
+                <a class="hidden text-sm font-bold uppercase tracking-wider text-primary hover:text-white transition-colors sm:block flex items-center gap-1"
+                    href="#">
+                    View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                <!-- Card 1 -->
+                <div
+                    class="group card-hover relative flex flex-col overflow-hidden rounded-xl bg-card-dark transition-all duration-300 cursor-pointer">
+                    <div
+                        class="absolute top-3 left-3 z-10 rounded bg-primary px-2 py-1 text-xs font-bold text-white shadow-lg">
+                        -20%</div>
+                    <div class="relative aspect-[3/4] w-full overflow-hidden">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                            data-alt="Futuristic soldier character concept art"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCurWh0svUL0vjFCix_Be-j1YaGzudKlHbSlhk-bworsWw1SG1NzqSm89Wwk5NBeX-5FPnLmhXxqB_v_EwNOKCBGoAJf5_Ks8eeYrCzMMGZ2YNU7cgfrcwWn2q6eh3mTUQBzvJUMkjugJE-LQdlM35XC99VLcwdf1K2qu7Y-PYzlyJxCPxH5JTXUM9ZdBnQ1wtNADLh0R9P2SDk3dkUJ0f_D4AP4eiysWdxq2R0sIiHMOT_jXge66BeaYfAudVaUSV3ZQ9i2hx3LMdP");'>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-card-dark via-transparent to-transparent opacity-60">
+                        </div>
+                        <!-- Quick Action Overlay -->
+                        <div
+                            class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 backdrop-blur-sm transition-opacity duration-300 group-hover:opacity-100">
+                            <button
+                                class="rounded-full bg-white p-3 text-black hover:bg-primary hover:text-white transition-colors">
+                                <span class="material-symbols-outlined block">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2 p-5">
+                        <h3 class="text-lg font-bold text-white group-hover:text-primary transition-colors">Assassin's
+                            Creed Mirage</h3>
+                        <div class="flex items-center gap-2 text-xs font-medium text-gray-400">
+                            <span class="rounded bg-[#222f49] px-1.5 py-0.5">RPG</span>
+                            <span class="rounded bg-[#222f49] px-1.5 py-0.5">Action</span>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-xs text-gray-500 line-through">$59.99</span>
+                                <span class="text-lg font-bold text-white">$47.99</span>
+                            </div>
+                            <span class="material-symbols-outlined text-gray-500 hover:text-white">favorite</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="group card-hover relative flex flex-col overflow-hidden rounded-xl bg-card-dark transition-all duration-300 cursor-pointer">
+                    <div class="relative aspect-[3/4] w-full overflow-hidden">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                            data-alt="Japanese samurai warrior silhouette with red sun background"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBl_riqg6R27JP9QBzaRR1t8KoDzF5A-WhtjcplQCfSkrOMNB9vWfaXP1otDlFsLbSR4QsYXdTYNG70iD29Bd_jrWZM1MzFsD7WWDzOMy-mZ701jjXpv5BW2D1dj-UbnqKh1uVgKQVBYWIQF9XU1K-LFxY29ydf8oRQHyTFRHFdAzeUYdpAA2MTgGUaLC7u1UDUsjlGoqKx1XxK5-A_zveQjKWE1Jrq8GKnYQlK6R_gApVr0NrC3zE2x3KV1cQCW2Rr7F59sTLpYZw2");'>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-card-dark via-transparent to-transparent opacity-60">
+                        </div>
+                        <!-- Quick Action Overlay -->
+                        <div
+                            class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 backdrop-blur-sm transition-opacity duration-300 group-hover:opacity-100">
+                            <button
+                                class="rounded-full bg-white p-3 text-black hover:bg-primary hover:text-white transition-colors">
+                                <span class="material-symbols-outlined block">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2 p-5">
+                        <h3 class="text-lg font-bold text-white group-hover:text-primary transition-colors">Ghost of
+                            Tsushima 2</h3>
+                        <div class="flex items-center gap-2 text-xs font-medium text-gray-400">
+                            <span class="rounded bg-[#222f49] px-1.5 py-0.5">Adventure</span>
+                            <span class="rounded bg-[#222f49] px-1.5 py-0.5">Open World</span>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-lg font-bold text-white">$69.99</span>
+                            </div>
+                            <span class="material-symbols-outlined text-gray-500 hover:text-white">favorite</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="group card-hover relative flex flex-col overflow-hidden rounded-xl bg-card-dark transition-all duration-300 cursor-pointer">
+                    <div
+                        class="absolute top-3 left-3 z-10 rounded bg-[#FFC107] text-black px-2 py-1 text-xs font-bold shadow-lg">
+                        NEW</div>
+                    <div class="relative aspect-[3/4] w-full overflow-hidden">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                            data-alt="Abstract colorful nebula space background"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmnOIAMTlxPT3Y9CxodF5QJr45oh40TFio6xqfa2vfoTH5fslteY_Vzh4doASFHNKeoFa-E5vxBQeghB4WUUfCS-dXx04zJb4zQMp7Xt7drefLG2AgepyT8bpVjt7NMbN141p7i0T5wlIQDNsdROda9OGP_nQQKayRWsN1Vo6jbAybYon1kIZzPgJF2OMu0FMwCACHzbYkAhOD1cn43OPYZb4GNQ0V18zSWhMReDOdmBayn7JkJg6IGWuAI0Q_5XnXgX5map_sMt1L");'>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-card-dark via-transparent to-transparent opacity-60">
+                        </div>
+                        <!-- Quick Action Overlay -->
+                        <div
+                            class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 backdrop-blur-sm transition-opacity duration-300 group-hover:opacity-100">
+                            <button
+                                class="rounded-full bg-white p-3 text-black hover:bg-primary hover:text-white transition-colors">
+                                <span class="material-symbols-outlined block">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2 p-5">
+                        <h3 class="text-lg font-bold text-white group-hover:text-primary transition-colors">Starfield
+                        </h3>
+                        <div class="flex items-center gap-2 text-xs font-medium text-gray-400">
+                            <span class="rounded bg-[#222f49] px-1.5 py-0.5">Sci-Fi</span>
+                            <span class="rounded bg-[#222f49] px-1.5 py-0.5">Space</span>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-lg font-bold text-white">$69.99</span>
+                            </div>
+                            <span class="material-symbols-outlined text-gray-500 hover:text-white">favorite</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="group card-hover relative flex flex-col overflow-hidden rounded-xl bg-card-dark transition-all duration-300 cursor-pointer">
+                    <div class="relative aspect-[3/4] w-full overflow-hidden">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                            data-alt="Dark fantasy landscape with mountains and fog"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUlkltFYEnzkr3bHltcn2lJU4B5qev2Q29XWHNRe7dDD6DbvbG659rWL6Sd24QVfkb3758A_PibkkiW1d4ad-igauWinQfSmeg1OxzYBG8EOycKJXmVO9NBTq9dQGxCHlOBYiQNESX5Bjrm7nksgB9VUN_HWegRgbShYCv7XlYSk0mzFFxrZmaD19zjEChr0FnRWYiwdmmwENDr75K0HObVM1RQ0pVI66251rKk-5VtwiG_4qwCwRBvl7x_22mIOt4HDdXk025UtSy");'>
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-card-dark via-transparent to-transparent opacity-60">
+                        </div>
+                        <!-- Quick Action Overlay -->
+                        <div
+                            class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 backdrop-blur-sm transition-opacity duration-300 group-hover:opacity-100">
+                            <button
+                                class="rounded-full bg-white p-3 text-black hover:bg-primary hover:text-white transition-colors">
+                                <span class="material-symbols-outlined block">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2 p-5">
+                        <h3 class="text-lg font-bold text-white group-hover:text-primary transition-colors">Elden Ring
+                        </h3>
+                        <div class="flex items-center gap-2 text-xs font-medium text-gray-400">
+                            <span class="rounded bg-[#222f49] px-1.5 py-0.5">Souls-like</span>
+                            <span class="rounded bg-[#222f49] px-1.5 py-0.5">Action</span>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-lg font-bold text-white">$59.99</span>
+                            </div>
+                            <span class="material-symbols-outlined text-gray-500 hover:text-white">favorite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Promotional Banner -->
+        <section class="relative overflow-hidden rounded-2xl bg-primary">
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&amp;w=2000&amp;auto=format&amp;fit=crop')] bg-cover bg-center opacity-30 mix-blend-overlay"
+                data-alt="Abstract retro technology background"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent"></div>
+            <div
+                class="relative z-10 flex flex-col items-start justify-between gap-8 p-8 md:flex-row md:items-center md:p-12 lg:p-16">
+                <div class="max-w-2xl">
+                    <h2 class="mb-4 text-3xl font-black uppercase italic tracking-tighter text-white md:text-5xl">
+                        Ultimate Pass
+                    </h2>
+                    <p class="text-lg font-medium text-blue-100 md:text-xl">
+                        Unlock over 100+ premium titles. Day one access to new releases. Cancel anytime.
+                    </p>
+                </div>
+                <div class="flex flex-col gap-3 sm:flex-row">
+                    <button
+                        class="whitespace-nowrap rounded-lg bg-white px-8 py-4 text-base font-bold uppercase tracking-wider text-primary hover:bg-gray-100 transition-colors shadow-xl">
+                        Subscribe for $9.99
+                    </button>
+                    <button
+                        class="whitespace-nowrap rounded-lg border-2 border-white px-8 py-4 text-base font-bold uppercase tracking-wider text-white hover:bg-white/10 transition-colors">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Latest News & Updates -->
+        <section>
+            <div class="mb-8 flex items-end justify-between">
+                <h2 class="text-3xl font-bold leading-tight tracking-tight text-white md:text-4xl">Latest Updates</h2>
+                <a class="hidden text-sm font-bold uppercase tracking-wider text-primary hover:text-white transition-colors sm:block flex items-center gap-1"
+                    href="#">
+                    View All News <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                <!-- Large Featured News Item -->
+                <div
+                    class="group relative overflow-hidden rounded-xl bg-card-dark col-span-1 lg:row-span-2 h-full min-h-[300px] flex flex-col">
+                    <div class="relative h-full w-full overflow-hidden flex-1">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                            data-alt="Esports arena stage with crowd and lights"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDiKDA5pzwA_wsrFz0EG-elCkBFC659xCLuelpu4RXSkFRSwgj_g1hLsr6uq4kPLMpQJIbnbot-En3BFTw-2lwR9oV3-3rxLJEgBK0RpFGbuWET9M3XUMjqFtiGWhw2FQ4WTZkWDTt_57bS0xBAQpwV6h8IW2SYVhFUXb6rBFOyteT8Meiu0-STgewKGYcllNDBrGDPRFdbuEUYbqZJKTThBvNk9PJaJh7w9MXSBEes62piyywyWRbDcbHSO-5dr2FYjfpqLGCclShb");'>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-card-dark via-transparent to-transparent">
+                        </div>
+                    </div>
+                    <div class="relative z-10 flex flex-col justify-end p-6 bg-card-dark">
+                        <div class="mb-2 flex items-center gap-3">
+                            <span
+                                class="rounded bg-primary/20 px-2 py-0.5 text-xs font-bold text-primary uppercase">Esports</span>
+                            <span class="text-xs text-gray-500">2 hours ago</span>
+                        </div>
+                        <h3 class="mb-2 text-2xl font-bold text-white group-hover:text-primary transition-colors">Global
+                            Championship Finals: Everything You Need to Know</h3>
+                        <p class="text-sm text-gray-400 line-clamp-2">The top teams from around the world are gathering
+                            in Seoul for the ultimate showdown. Check out the schedule, teams, and drops available.</p>
+                    </div>
+                </div>
+                <!-- Small News Item 1 -->
+                <div
+                    class="group flex gap-4 overflow-hidden rounded-xl bg-card-dark p-4 hover:bg-[#1e2a40] transition-colors cursor-pointer">
+                    <div class="aspect-video w-40 shrink-0 overflow-hidden rounded-lg">
+                        <div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                            data-alt="Game development screen code and graphics"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTlN9Dca7tDfPdJ08pQ6OZKesjlozbpyPlhbKme2uMvIxUyiHj9EPdwciVL5J8w2ledJKvWjBtUhUJG1PFBnlRD6ETQ5bSoXgnTA2SiTfu4HAhfIBy29sR_YyrLUBxtrWMbkC3LEUHb7PXzKa72sMfbaUeyO93U7Casmh2khD4UzHD1pUJKHYT_Wui5ZPnOqY8y6ef8PRiev-0LxAclxeEC5TdnssGTDGRPBSI5LtUR5ZUwtibLN0rDy9uaMzm7oW90EYiDNwgsMf_");'>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <div class="mb-1 flex items-center gap-2">
+                            <span class="text-xs font-bold text-[#FFC107] uppercase">Patch Notes</span>
+                            <span class="text-[10px] text-gray-500">Oct 24, 2023</span>
+                        </div>
+                        <h3
+                            class="mb-1 text-lg font-bold leading-tight text-white group-hover:text-primary transition-colors">
+                            Update 2.1: Performance Boosts &amp; New Maps</h3>
+                        <p class="text-xs text-gray-400 line-clamp-2">Detailed breakdown of the latest stability
+                            improvements and the new desert arena map added to rotation.</p>
+                    </div>
+                </div>
+                <!-- Small News Item 2 -->
+                <div
+                    class="group flex gap-4 overflow-hidden rounded-xl bg-card-dark p-4 hover:bg-[#1e2a40] transition-colors cursor-pointer">
+                    <div class="aspect-video w-40 shrink-0 overflow-hidden rounded-lg">
+                        <div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                            data-alt="Virtual reality headset controller close up"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOphCuVcii78o1CFPS6EinlnmmudUor9ppTdBB1UzXCTyOrwYYEwpUD8kweSF-e72Rt0YqWNnvwZRO-k5clIfcqoQxT0FSdR2IYAatFaNCTT55mHAwArHOuySPkSbl5oyKrJ3OYBolFkaOC1bcJCmJk_OPdGWq01TqoD08VHUbV3BB9XMmuljunLYMuEERLHy851llQi_8NHD_wHLi3wDmIjbgiarZj8U2S91IwIBtow2RtpDFOQDrvA5z5nFVejni8Mn9jyNXQ43-");'>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <div class="mb-1 flex items-center gap-2">
+                            <span class="text-xs font-bold text-blue-400 uppercase">Hardware</span>
+                            <span class="text-[10px] text-gray-500">Oct 22, 2023</span>
+                        </div>
+                        <h3
+                            class="mb-1 text-lg font-bold leading-tight text-white group-hover:text-primary transition-colors">
+                            Next-Gen VR Support Coming Soon</h3>
+                        <p class="text-xs text-gray-400 line-clamp-2">Experience immersion like never before with full
+                            support for the latest VR headsets launching this holiday season.</p>
+                    </div>
+                </div>
+                <!-- Small News Item 3 -->
+                <div
+                    class="group flex gap-4 overflow-hidden rounded-xl bg-card-dark p-4 hover:bg-[#1e2a40] transition-colors cursor-pointer">
+                    <div class="aspect-video w-40 shrink-0 overflow-hidden rounded-lg">
+                        <div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                            data-alt="Game controller on a dark background"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdsZ6brJd6p0JRbxK3oBLuEB9hIJAEm80Lznndl293j1etwc91gWcVMBNett6NoSsiI9K1FJLqRInTLqeFxip-4CXeDakU8ccix5El4nqkfdqeCYGeNpzIck2v_yEhCkbz7EwytJwzdgHUpcDjJvn6gZFcyp1GQTMmLaKyEf2yAEE3hmljXmv9MDMPwXRu3-D6aZuOCSRChH9e2vl-69lj6KJdJmav4w9QAebBI2EbAhBHdRsgr3j_ZIyjBhvPjlWefcrGGo-wk4I8");'>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <div class="mb-1 flex items-center gap-2">
+                            <span class="text-xs font-bold text-green-400 uppercase">Community</span>
+                            <span class="text-[10px] text-gray-500">Oct 20, 2023</span>
+                        </div>
+                        <h3
+                            class="mb-1 text-lg font-bold leading-tight text-white group-hover:text-primary transition-colors">
+                            Community Spotlight: Best Mod of the Month</h3>
+                        <p class="text-xs text-gray-400 line-clamp-2">Highlighting the incredible work of our community
+                            modders who have completely transformed the gameplay experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-[#0b0f17] pt-16 pb-8 border-t border-[#222f49]">
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10">
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5 mb-12">
+                <div class="col-span-2 lg:col-span-2 pr-8">
+                    <div class="flex items-center gap-2 text-white mb-6">
+                        <div class="size-6 text-primary">
+                            <svg class="h-full w-full" fill="none" viewbox="0 0 48 48"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd"
+                                    d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z"
+                                    fill="currentColor" fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-xl font-bold tracking-tight">NexusPlay</h2>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 max-w-sm">
+                        NexusPlay is the premier destination for gamers. Discover, play, and connect with a global
+                        community of players. The future of gaming starts here.
+                    </p>
+                    <div class="flex gap-4">
+                        <a class="h-10 w-10 flex items-center justify-center rounded-full bg-[#182234] text-gray-400 hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <!-- Twitter Icon placeholder using font -->
+                            <span class="font-bold">X</span>
+                        </a>
+                        <a class="h-10 w-10 flex items-center justify-center rounded-full bg-[#182234] text-gray-400 hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="font-bold">fb</span>
+                        </a>
+                        <a class="h-10 w-10 flex items-center justify-center rounded-full bg-[#182234] text-gray-400 hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="font-bold">in</span>
+                        </a>
+                        <a class="h-10 w-10 flex items-center justify-center rounded-full bg-[#182234] text-gray-400 hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="font-bold">yt</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <h4 class="text-white font-bold uppercase tracking-wider text-sm">Platform</h4>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Store</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Community</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Download App</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Ultimate Pass</a>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <h4 class="text-white font-bold uppercase tracking-wider text-sm">Support</h4>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Help Center</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">System Status</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Refund Policy</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Contact Us</a>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <h4 class="text-white font-bold uppercase tracking-wider text-sm">Company</h4>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">About</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Careers</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Press</a>
+                    <a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Legal</a>
+                </div>
+            </div>
+            <div class="border-t border-[#222f49] pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-xs">
+                    © 2024 Nexus Gaming Inc. All rights reserved. All trademarks are property of their respective
+                    owners.
+                </p>
+                <div class="flex gap-6">
+                    <a class="text-gray-500 hover:text-white text-xs transition-colors" href="#">Privacy Policy</a>
+                    <a class="text-gray-500 hover:text-white text-xs transition-colors" href="#">Terms of Service</a>
+                    <a class="text-gray-500 hover:text-white text-xs transition-colors" href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

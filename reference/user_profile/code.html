@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nexus Gaming - User Profile</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&amp;family=Space+Grotesk:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Config -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "card-dark": "#1a1d24",
+                        "text-secondary": "#9ca6ba",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen text-slate-900 dark:text-white font-display overflow-x-hidden selection:bg-primary selection:text-white">
+<!-- Top Navigation -->
+<nav class="sticky top-0 z-50 border-b border-[#282e39] bg-[#101622]/90 backdrop-blur-md">
+<div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<!-- Logo -->
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-4xl">sports_esports</span>
+</div>
+<h2 class="text-white text-xl font-bold tracking-tight">Nexus Gaming</h2>
+</div>
+<!-- Nav Links (Desktop) -->
+<div class="hidden md:flex items-center gap-6">
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="#">Store</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="#">Library</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="#">Community</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="#">Support</a>
+</div>
+</div>
+<!-- Search & Profile -->
+<div class="flex items-center gap-6">
+<div class="hidden sm:flex items-center bg-[#282e39] rounded-full px-3 py-1.5 w-64 border border-transparent focus-within:border-primary transition-colors">
+<span class="material-symbols-outlined text-[#9ca6ba] text-xl">search</span>
+<input class="bg-transparent border-none text-white placeholder-[#9ca6ba] text-sm w-full focus:ring-0" placeholder="Search games..." type="text"/>
+</div>
+<div class="flex items-center gap-3 pl-4 border-l border-[#282e39]">
+<span class="material-symbols-outlined text-[#9ca6ba] hover:text-white cursor-pointer">notifications</span>
+<div class="h-10 w-10 rounded-full bg-cover bg-center border-2 border-[#282e39] cursor-pointer" data-alt="User avatar thumbnail" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJwRXXVLHHSl3__nmdyR79iUnViRJRSaMRrqxJglb0PDg2X8A-XKHrH20YERFrwnO3bydeYJkIXIAMLQ97jyOEZenbB_2ozAvEMPpROPzWj7OXpKdSVifvNEqfn3WzDHYN-ZfZFQlkJKPO96IiFblpCeUDH7nyokOxyCFQH-ZpP6V4HJLj-9odXzqlcStTYEbwx62VmwdNQXscdCd2q0YLX7U_-LWDszoJynzZRlTp2K-iDipXhadUehzmN3Ow5OcIMHEiKa5oVMRE');"></div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<!-- Hero Profile Section -->
+<div class="relative w-full">
+<!-- Cinematic Banner -->
+<div class="h-[320px] w-full bg-cover bg-center relative group" data-alt="Cyberpunk city street at night with neon lights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB0KWWxjWTb-bUZh31lLu0pi_koeBnHQBe_U-waDgHhETFn6B6YQ6Zmwdw67zTADSIHr9hf2Fd4qwbcJkWLhJW7ZRUPdwXRpDA6koYCr90wDzfFQH3VmQW1PupFBHDBPVz6xZjjA9FFM9aehmG827F3FVJubw9K5FGflNv38pvM5RXuki-JJfW1CDV0UHodIv_itiw5BeUjeMwbyUxxYdGobdVg2_0POdVEdN7Q8nRRez9xV2CQUNikRwG4Sl3kfBs84THmtT26GUrr');">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/50 to-transparent"></div>
+<!-- Edit Cover Button -->
+<button class="absolute top-6 right-6 bg-black/50 hover:bg-black/70 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2 transition-all opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+                Change Cover
+            </button>
+</div>
+<!-- Profile Info Card (Floating) -->
+<div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative -mt-24 z-10 pb-6">
+<div class="flex flex-col md:flex-row items-end md:items-center gap-6">
+<!-- Avatar -->
+<div class="relative">
+<div class="h-36 w-36 md:h-44 md:w-44 rounded-2xl border-4 border-background-dark bg-cover bg-center shadow-2xl" data-alt="Profile avatar of a young man" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSAlvWmA3B_vUDWw9DxGpdDTOUVVho_nBgGzj0_bWWyBMUl_R2r9o53Bl1Hpw-LEKf0H_ia9FkiqWvCi3MOC8j6iLJqxY8OMW9pT5OP4v-cJcro2Dph8zwA97ewAbBZ5SSw0JTxr9me_SIC2T-xv8bvXMqg5_KGx2nFnQk_OUkGkpiNzh0aO9XZrF2yGMBKOW1wsgeDuEtTQWJXtKWQYGuI1uUAdEHp94rGp9yI8vWWM5S_HcvAn4K8fWCGWI9yycsahjEQrSBAFpX');"></div>
+<div class="absolute -bottom-3 -right-3 bg-background-dark p-1.5 rounded-full">
+<div class="h-8 w-8 bg-green-500 rounded-full border-4 border-background-dark flex items-center justify-center">
+<span class="sr-only">Online</span>
+</div>
+</div>
+</div>
+<!-- User Details -->
+<div class="flex-1 w-full md:w-auto mb-2 md:mb-6">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h1 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-2">ShadowSlayer99</h1>
+<div class="flex items-center gap-3 text-text-secondary text-sm md:text-base mb-3">
+<span class="flex items-center gap-1 text-primary font-bold"><span class="material-symbols-outlined text-lg">verified</span> Elite Member</span>
+<span>•</span>
+<span>San Francisco, CA</span>
+<span>•</span>
+<span>Joined 2019</span>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="bg-[#282e39] hover:bg-[#353c4a] text-white px-6 py-2.5 rounded-xl font-bold text-sm transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">edit</span>
+                                Edit Profile
+                            </button>
+<button class="bg-[#282e39] hover:bg-[#353c4a] text-white p-2.5 rounded-xl transition-colors">
+<span class="material-symbols-outlined text-lg">share</span>
+</button>
+</div>
+</div>
+<!-- Level & XP Bar -->
+<div class="w-full max-w-2xl mt-1">
+<div class="flex justify-between items-end mb-2">
+<span class="text-white font-bold text-lg">Level 54</span>
+<span class="text-text-secondary text-xs uppercase tracking-wider font-bold">45,200 / 50,000 XP</span>
+</div>
+<div class="h-3 w-full bg-[#282e39] rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[90%] rounded-full shadow-[0_0_15px_rgba(13,89,242,0.6)]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Tabs Navigation -->
+<div class="sticky top-16 z-40 bg-background-dark/95 backdrop-blur border-b border-[#282e39] shadow-sm">
+<div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex gap-8 overflow-x-auto no-scrollbar">
+<a class="py-4 border-b-[3px] border-primary text-white font-bold text-sm tracking-wide whitespace-nowrap" href="#">Overview</a>
+<a class="py-4 border-b-[3px] border-transparent text-text-secondary hover:text-white font-medium text-sm tracking-wide transition-colors whitespace-nowrap" href="#">Games Library</a>
+<a class="py-4 border-b-[3px] border-transparent text-text-secondary hover:text-white font-medium text-sm tracking-wide transition-colors whitespace-nowrap" href="#">Achievements</a>
+<a class="py-4 border-b-[3px] border-transparent text-text-secondary hover:text-white font-medium text-sm tracking-wide transition-colors whitespace-nowrap" href="#">Friends (24)</a>
+<a class="py-4 border-b-[3px] border-transparent text-text-secondary hover:text-white font-medium text-sm tracking-wide transition-colors whitespace-nowrap" href="#">Inventory</a>
+<a class="py-4 border-b-[3px] border-transparent text-text-secondary hover:text-white font-medium text-sm tracking-wide transition-colors whitespace-nowrap" href="#">Settings</a>
+</div>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Main Feed (8 cols) -->
+<div class="lg:col-span-8 space-y-10">
+<!-- Recently Played Carousel -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-2xl font-bold text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">history</span>
+                            Recently Played
+                        </h3>
+<a class="text-sm text-text-secondary hover:text-primary transition-colors font-medium" href="#">View All Games</a>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<!-- Game 1 -->
+<div class="group relative bg-card-dark rounded-xl overflow-hidden hover:scale-[1.02] transition-transform duration-300 shadow-lg">
+<div class="aspect-[3/4] bg-cover bg-center" data-alt="Cyberpunk futuristic city game cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuCzZxppIsjYTTy7NXzyNnvquzJpaUiev-Cc8qym8ss1nR26CDJaX4MnskplHleEZy2Sbxo7Wib1gI55_E-pjoprbVMXrdyunhIwfcKggviRkxIEQwWvFfDhT4HgnK7AgRQf9utiCNOzS9STFjF4TVW33QssLGzLYQcN5-Fe-dzrXUsVmHGbyNmKWIIxIdpTFGXmFPmOUSv1uViEP6BC9Awfxzz95p4KLS3e7YGxgwytz1pYtXIVslR5oaqOfDrMJLbbkZ7dvZgjZm');">
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
+<button class="bg-primary text-white p-3 rounded-full hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="p-3">
+<h4 class="text-white font-bold truncate">Cyberpunk 2077</h4>
+<p class="text-text-secondary text-xs">245 hrs played</p>
+</div>
+</div>
+<!-- Game 2 -->
+<div class="group relative bg-card-dark rounded-xl overflow-hidden hover:scale-[1.02] transition-transform duration-300 shadow-lg">
+<div class="aspect-[3/4] bg-cover bg-center" data-alt="Fantasy landscape game cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC9IIqGoHkzhaoqHJmfFi-gREBKAnP_gxCIVfwhsk1IijuizTkUgpLzcBK1chkSKMU0jzUFXSFwIBnffln3mlxvjrGHHjC7f2iXgTe8G8hL7Sqw9866zjPVbKBqJbUEX5GIox5WwEuqvL2GHiGCNtE01WclyBBD0HZCzZ3ONAIM6CCbR7eHOMp6ksihCdGy5BeireOFTzDmrzcXYvuJs1C38LLzpV-XivvAKQms-t9Hv7kU6G7y9oTVve3Z_WH23L9u7Vy2eBf0FPr3');">
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
+<button class="bg-primary text-white p-3 rounded-full hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="p-3">
+<h4 class="text-white font-bold truncate">Elden Ring</h4>
+<p class="text-text-secondary text-xs">120 hrs played</p>
+</div>
+</div>
+<!-- Game 3 -->
+<div class="group relative bg-card-dark rounded-xl overflow-hidden hover:scale-[1.02] transition-transform duration-300 shadow-lg">
+<div class="aspect-[3/4] bg-cover bg-center" data-alt="Tactical shooter soldier game cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDoKXOoxd9VZsV4U3W9pFajMp1O54MHb3QxLygzWy2v9zg__dk9NRgc1UrqotUykI7KJHuhyzudGG7V3F_Ot2rI4EDCabyDHpalp7mJ5cSkQHD-_oTHwhuK42EnH3GPtgLLiV57kSJcJhj5qUvlKiymCUsuwcSPKf36-7wDOVzAJslcSrvYYTkCUX3NpkmR_FZn-4DnWTzV-LdEKzC5toNLKIpsjpSEwbvNwf3YBxJyAWqhGB7sniK6hSfJ5D4TCamwb1Zh8QwLof1o');">
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
+<button class="bg-primary text-white p-3 rounded-full hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="p-3">
+<h4 class="text-white font-bold truncate">Valorant</h4>
+<p class="text-text-secondary text-xs">890 hrs played</p>
+</div>
+</div>
+<!-- Game 4 -->
+<div class="group relative bg-card-dark rounded-xl overflow-hidden hover:scale-[1.02] transition-transform duration-300 shadow-lg">
+<div class="aspect-[3/4] bg-cover bg-center" data-alt="Sci-fi space warrior game cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKuoUVb4a03ik_8zAfP41_3u7iL0E71vNKI51uM7rwOGKF0cKX8T0ke7vRMKXeitdNIIaupGSAERpC_xCf7ZvdnzZtfbmrQYVz0NwfsGxFLWBlK6VDwdNamqB7SNuJI4xqxHF5AGX5U-bq4bNN0EaHv42MCq7z6QjbkfcgZw4XNFv76Te6U1PjIuhUiJ5wG_uVo-BibiSTpqWaPKpyhhTQvRgjKfjMy4rxdP9CyNO-SgIMz2N0PJ2lho6cIE9TJhlXxQYuPG2J5lR7');">
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
+<button class="bg-primary text-white p-3 rounded-full hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="p-3">
+<h4 class="text-white font-bold truncate">Apex Legends</h4>
+<p class="text-text-secondary text-xs">450 hrs played</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trophy Cabinet / Achievements -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-2xl font-bold text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-yellow-500">emoji_events</span>
+                            Trophy Cabinet
+                        </h3>
+<a class="text-sm text-text-secondary hover:text-primary transition-colors font-medium" href="#">View All Achievements</a>
+</div>
+<div class="bg-card-dark rounded-xl p-6 border border-[#282e39]">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<!-- Rare Achievement -->
+<div class="flex flex-col items-center text-center gap-2 group cursor-pointer">
+<div class="h-20 w-20 rounded-xl bg-gradient-to-br from-yellow-600/20 to-yellow-900/20 border-2 border-yellow-600/50 flex items-center justify-center group-hover:border-yellow-500 group-hover:shadow-[0_0_15px_rgba(234,179,8,0.3)] transition-all">
+<span class="material-symbols-outlined text-4xl text-yellow-500">diamond</span>
+</div>
+<div>
+<p class="text-white font-bold text-sm leading-tight">Legendary</p>
+<p class="text-text-secondary text-[10px] uppercase tracking-wide mt-1">0.1% of players</p>
+</div>
+</div>
+<!-- Achievement -->
+<div class="flex flex-col items-center text-center gap-2 group cursor-pointer">
+<div class="h-20 w-20 rounded-xl bg-[#282e39] border-2 border-transparent flex items-center justify-center group-hover:border-primary group-hover:bg-[#2f3642] transition-all">
+<span class="material-symbols-outlined text-4xl text-blue-400">swords</span>
+</div>
+<div>
+<p class="text-white font-bold text-sm leading-tight">First Blood</p>
+<p class="text-text-secondary text-[10px] uppercase tracking-wide mt-1">Valorant</p>
+</div>
+</div>
+<!-- Achievement -->
+<div class="flex flex-col items-center text-center gap-2 group cursor-pointer">
+<div class="h-20 w-20 rounded-xl bg-[#282e39] border-2 border-transparent flex items-center justify-center group-hover:border-primary group-hover:bg-[#2f3642] transition-all">
+<span class="material-symbols-outlined text-4xl text-purple-400">auto_fix</span>
+</div>
+<div>
+<p class="text-white font-bold text-sm leading-tight">Master Crafter</p>
+<p class="text-text-secondary text-[10px] uppercase tracking-wide mt-1">Elden Ring</p>
+</div>
+</div>
+<!-- Achievement -->
+<div class="flex flex-col items-center text-center gap-2 group cursor-pointer">
+<div class="h-20 w-20 rounded-xl bg-[#282e39] border-2 border-transparent flex items-center justify-center group-hover:border-primary group-hover:bg-[#2f3642] transition-all">
+<span class="material-symbols-outlined text-4xl text-green-400">flag</span>
+</div>
+<div>
+<p class="text-white font-bold text-sm leading-tight">Survivor</p>
+<p class="text-text-secondary text-[10px] uppercase tracking-wide mt-1">Apex Legends</p>
+</div>
+</div>
+<!-- Achievement -->
+<div class="flex flex-col items-center text-center gap-2 group cursor-pointer">
+<div class="h-20 w-20 rounded-xl bg-[#282e39] border-2 border-transparent flex items-center justify-center group-hover:border-primary group-hover:bg-[#2f3642] transition-all">
+<span class="material-symbols-outlined text-4xl text-red-400">local_fire_department</span>
+</div>
+<div>
+<p class="text-white font-bold text-sm leading-tight">Hot Streak</p>
+<p class="text-text-secondary text-[10px] uppercase tracking-wide mt-1">Overwatch 2</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Activity Feed -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-2xl font-bold text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">feed</span>
+                            Activity Feed
+                        </h3>
+</div>
+<div class="bg-card-dark rounded-xl border border-[#282e39] divide-y divide-[#282e39]">
+<div class="p-4 flex gap-4 hover:bg-[#282e39]/50 transition-colors cursor-pointer">
+<div class="h-12 w-12 rounded-lg bg-cover bg-center shrink-0" data-alt="Game icon" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBjBP_4GND1zeueZUV4WjKOpyRrTBMlCd4-k8IT_cTDWr7qzr847WE8EKesciISD78IClE0Bjlk7lDHWpXcZaB11ygML3CYHwxllzWeEwlvaUT7s_WDDl2Tgw0462RAXe37Tpav8MtCUI3-ecCH6FvFgI2MQWmPQNEmRWeS2jUEBgI1s34llp89vjEJ1l3FvdCJoXk7FvJnPX_aGZct_cebDT0ZnHu4aoqEL_NGj666syYlFmtTk2G9J-YHIwc8qS1zO53ye0zf_zDt');"></div>
+<div class="flex-1">
+<p class="text-white text-sm"><span class="font-bold">ShadowSlayer99</span> unlocked <span class="text-primary font-bold">The City is Mine</span> in <span class="text-white font-bold">Cyberpunk 2077</span></p>
+<p class="text-text-secondary text-xs mt-1">2 hours ago</p>
+</div>
+<button class="text-text-secondary hover:text-white transition-colors">
+<span class="material-symbols-outlined">thumb_up</span>
+</button>
+</div>
+<div class="p-4 flex gap-4 hover:bg-[#282e39]/50 transition-colors cursor-pointer">
+<div class="h-12 w-12 rounded-lg bg-cover bg-center shrink-0" data-alt="Game icon" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCgHkybOvKh0eQXdZDpE6v6TfX2tDDzxdOgv6RdOCcduiZYHL8S_EjBzAHi3FnHJ3H-_IBBzv032cpiaBtTBk958nv9gae8E1qS_xq5KOCseZP4-tfSqy8-vzCtRdKJIB5-7GtaBu2PSQ97LlPH48YX7B0NwPnDtou0svHLKWpS6T1Srlh9LCFRZFZsaxiWi5nri1eF_DUoPECxKAH2RRRfNWLoz0KyE8ldrWr-Q-QAcH6IKKv_ykD1zMacIZK_i0OW7zcQvzPhH2HO');"></div>
+<div class="flex-1">
+<p class="text-white text-sm"><span class="font-bold">ShadowSlayer99</span> posted a screenshot in <span class="text-white font-bold">Elden Ring</span></p>
+<div class="mt-2 h-32 w-56 rounded-lg bg-cover bg-center" data-alt="Screenshot of gameplay" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCHQqmf_EEloA5K9Daev28yXf-xgxtPp_Rg_sSu550q3FHuoLckMtO0pg78oq5K9MuW6kZ4KSTL6d64SxyLeVhWnqif_TrGhsKYW3n12q_7cAShuW_Jq_RXDGZVge0kZBmkpIsc4RY7M5oGsMrZoVJBneiNZczTayoUng5EN_RUJJIIMojFTou6d2f1NFg6i_jk7U110dWUQ_ulE4PD1XLRuHEYKK5bWzCHeBf--U45m0oGTAB0nmIl1c8Mm0bfybCbL_uTFZDFm6jA');"></div>
+<p class="text-text-secondary text-xs mt-2">5 hours ago</p>
+</div>
+<button class="text-text-secondary hover:text-white transition-colors">
+<span class="material-symbols-outlined">thumb_up</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Sidebar (4 cols) -->
+<div class="lg:col-span-4 space-y-8">
+<!-- Stats Card -->
+<div class="bg-card-dark rounded-xl p-6 border border-[#282e39] shadow-lg">
+<h4 class="text-white font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">bar_chart</span>
+                        Career Stats
+                    </h4>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-background-dark p-4 rounded-lg text-center">
+<p class="text-text-secondary text-xs font-bold uppercase">Total Hours</p>
+<p class="text-white text-2xl font-bold mt-1">3,450</p>
+</div>
+<div class="bg-background-dark p-4 rounded-lg text-center">
+<p class="text-text-secondary text-xs font-bold uppercase">Games Owned</p>
+<p class="text-white text-2xl font-bold mt-1">142</p>
+</div>
+<div class="bg-background-dark p-4 rounded-lg text-center">
+<p class="text-text-secondary text-xs font-bold uppercase">Completion</p>
+<p class="text-white text-2xl font-bold mt-1">42%</p>
+</div>
+<div class="bg-background-dark p-4 rounded-lg text-center">
+<p class="text-text-secondary text-xs font-bold uppercase">Badges</p>
+<p class="text-white text-2xl font-bold mt-1">18</p>
+</div>
+</div>
+</div>
+<!-- Online Friends -->
+<div class="bg-card-dark rounded-xl p-6 border border-[#282e39] shadow-lg">
+<div class="flex items-center justify-between mb-4">
+<h4 class="text-white font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-green-500">group</span>
+                            Online Friends
+                        </h4>
+<span class="bg-[#282e39] text-white text-xs px-2 py-0.5 rounded font-bold">4</span>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Friend 1 -->
+<div class="flex items-center gap-3 group cursor-pointer">
+<div class="relative">
+<div class="h-10 w-10 rounded-full bg-cover bg-center" data-alt="Friend avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBoczDRBF0DuVCz5ioEH6L9qmocvfNh8_uIvsNa8TBDOa-9cZCroWoWD5iV4ArV1wYb1VWzZH_2hN1Ec0sJgX9EmTzowTb3FP4nqslyeegm8YMtWYjOF_31fH60v1X6caoxujdUjDrYuiysAd-M2mJm5_8yi1pixQ4uaWbHvr8zw9mgUcjI_YsaAW0jAvMwOxEsShHbrxeUbv6HbCQpO7QwcY7JjzBpJdxjrdoNxWs9zlz5rtD32JmYxwrbX3sqRUO-RGBcpqzlPsV-');"></div>
+<div class="absolute bottom-0 right-0 h-2.5 w-2.5 bg-green-500 border-2 border-card-dark rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">ViperStrike</p>
+<p class="text-text-secondary text-xs truncate">Playing Valorant</p>
+</div>
+<button class="h-8 w-8 rounded-full bg-[#282e39] hover:bg-primary text-white flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-sm">chat_bubble</span>
+</button>
+</div>
+<!-- Friend 2 -->
+<div class="flex items-center gap-3 group cursor-pointer">
+<div class="relative">
+<div class="h-10 w-10 rounded-full bg-cover bg-center" data-alt="Friend avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDoNqE5YWA3pKItjl5CziJeGXuF5Jt5_fKD9AZBluXJ9ct_IdJPOqhyWl0ddfnQMmdKUK8ZVhQni1p70-ElhOSuzjtr4TjX7tYtu1Z7IYi8rq80e2Ukux-15CFaEp66saPpdqLrkae38ZmORBA4R9gc_L1nSApi0vh6kNHlnWiGtI1KlNbfuJTf9oG-nzS0Ii1NpzqguXqqDXiwqzpJuG3SkFrPGhQeDEYHE_M9ZnzFboC2Sc6yTWp-wbP58gYARnW2ru3MYHedSG3L');"></div>
+<div class="absolute bottom-0 right-0 h-2.5 w-2.5 bg-green-500 border-2 border-card-dark rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">PixelQueen</p>
+<p class="text-text-secondary text-xs truncate">In Menu</p>
+</div>
+<button class="h-8 w-8 rounded-full bg-[#282e39] hover:bg-primary text-white flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-sm">chat_bubble</span>
+</button>
+</div>
+<!-- Friend 3 -->
+<div class="flex items-center gap-3 group cursor-pointer">
+<div class="relative">
+<div class="h-10 w-10 rounded-full bg-cover bg-center" data-alt="Friend avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBXrcyzxMP9pXPIASErmwddiZ_4RDsxyi_zl7rRrqjKFjhhjkOC5Rq2NvtE7tJO9Ditd9c88zgmG9U0aEOy3tG2DY_7hEHPoOyhHSxI7Yw8CjsEKU_rnBsjpu83mlHooiagHrulyPH7M7wy6GXLlOrSjeCAhCevPqepJgRWLKKn13TpFfQrYOR0BaYNgFzLeZBBHqoOvLKmLaBhP6s7GzNEFeH2To2-rPpNFzfvPbRmvFOOSw5x-1ZyZOhmC8PpTFgAEZEJPBgfrZOv');"></div>
+<div class="absolute bottom-0 right-0 h-2.5 w-2.5 bg-yellow-500 border-2 border-card-dark rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">DriftKing</p>
+<p class="text-text-secondary text-xs truncate">Away for 5m</p>
+</div>
+<button class="h-8 w-8 rounded-full bg-[#282e39] hover:bg-primary text-white flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-sm">chat_bubble</span>
+</button>
+</div>
+<!-- Friend 4 -->
+<div class="flex items-center gap-3 group cursor-pointer">
+<div class="relative">
+<div class="h-10 w-10 rounded-full bg-cover bg-center" data-alt="Friend avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBWXfrRm1fDW6C_9z5GbIJ_GDksrGjL9Kk9peoZ-FKGtEDzP_OTs_FtE5QWeF6WWe6afXgjovWdKrSZ3OY0d7ut3wEEmH0SO_wB1v4rLjEKIlLLwb_zTr6VMiivUDshkEZ24TVcf2ApgIPittR8BeWccu43duN21c6Oa4FsWx1r60yifXf2drS54D9F1L7SuIjkHIwFL8Q4yD9r3_W-g_LfyAGYYMEePtf0R5YEdoR4-Q1d1YDPHU0F6F-mpBwj-v4U7RN4rUUH6i5P');"></div>
+<div class="absolute bottom-0 right-0 h-2.5 w-2.5 bg-primary border-2 border-card-dark rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">NeonRider</p>
+<p class="text-primary text-xs truncate font-medium">Watching Stream</p>
+</div>
+<button class="h-8 w-8 rounded-full bg-[#282e39] hover:bg-primary text-white flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-sm">chat_bubble</span>
+</button>
+</div>
+</div>
+<button class="w-full mt-4 py-2 text-sm text-text-secondary hover:text-white border border-[#282e39] rounded-lg hover:bg-[#282e39] transition-colors">View All Friends</button>
+</div>
+<!-- Customization Ad -->
+<div class="bg-gradient-to-br from-primary/20 to-primary/5 rounded-xl p-6 border border-primary/20 relative overflow-hidden group cursor-pointer">
+<div class="absolute -right-4 -top-4 bg-primary/20 rounded-full h-24 w-24 blur-xl group-hover:bg-primary/30 transition-colors"></div>
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-2xl">palette</span>
+<h4 class="text-white font-bold text-lg">Customize Profile</h4>
+</div>
+<p class="text-text-secondary text-sm mb-4">Unlock new backgrounds, avatars, and color themes.</p>
+<button class="bg-white text-background-dark font-bold text-sm px-4 py-2 rounded-lg hover:bg-gray-100 transition-colors">Go to Shop</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Simple Footer -->
+<footer class="border-t border-[#282e39] mt-12 py-8 bg-[#101622]">
+<div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-text-secondary text-sm">© 2024 Nexus Gaming. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-text-secondary hover:text-white text-sm" href="#">Privacy Policy</a>
+<a class="text-text-secondary hover:text-white text-sm" href="#">Terms of Service</a>
+<a class="text-text-secondary hover:text-white text-sm" href="#">Cookie Settings</a>
+</div>
+</div>
+</footer>
+</body></html>
